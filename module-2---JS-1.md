@@ -6,8 +6,8 @@ materials
 * [cross-module project pt. 1](https://github.com/be-hacking-hyf/cross-module-1)
 
 coaches
-* [coach 1 github]()
-* [coach 2 github]()
+* [Evan Cole](https://github.com/colevandersWands)
+* [Tim Nielens]()
 
 ### Index
 * [emoji dictionary](#emoji-dictionary)
