@@ -41,8 +41,8 @@ coaches
 | :white_check_mark: | student | think it's done | 
 | :white_check_mark: | coaches | homework is checked and OK |
 | :warning: | coaches | homework has a few issues, see comments and send a message on slack |
-| :shipit: | coach | we've posted an answer to your question  | 
-| :star2: | coach | you did something awesome |
+| :shipit: | coaches | we've posted an answer to your question  | 
+| :star2: | coaches | you did something awesome |
 
 and [a whole bunch more emojis](https://gist.github.com/rxaviers/7360908) for fun.
 
