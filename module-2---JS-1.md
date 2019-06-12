@@ -2,8 +2,11 @@
 
 materials
 * JavaScript 1: [beta](https://github.com/be-hacking-hyf/javascrpt-1) (the one you used in class), [original](https://github.com/HackYourFutureBelgium/JavaScript1) (the standard HYF JS1)
+    * do not fork this repo, we'll be updating it regularly 
 * [homeworks template repo](https://github.com/be-hacking-hyf/javascript-1-homework)
+    * fork this repo to complete the assignments on your account
 * [cross-module project pt. 1](https://github.com/be-hacking-hyf/cross-module-1)
+    * fork this repo to complete the project on your account
 
 coaches
 * [Evan Cole](https://github.com/colevandersWands)
