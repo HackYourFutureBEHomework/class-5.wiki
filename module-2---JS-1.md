@@ -52,16 +52,15 @@ and [a whole bunch more emojis](https://gist.github.com/rxaviers/7360908) for fu
 
 ### Homework Check-Off 1
 
-(send a Pull Request adding a row with your name and a link to your homework repo.  Send PR's to update your row with status emoji's and comments)
+Add a row into this table with a link to your homework repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
 
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
-| Star Student | :question: | I'm having trouble with ```const``` vs. ```var``` | :shipit: | check out [this video](https://tylermcginnis.com/var-let-const/) |
-| [evan]() | :question: | nothing makes sense |  | |
+| [Star Student](https://www.badgerbadgerbadger.com) | :question: | I'm having trouble with ```const``` vs. ```var``` | :shipit: | check out [this video](https://tylermcginnis.com/var-let-const/) |
 
 ### Project Check-Off 1
 
-(send a Pull Request adding a row with your name and a link to your project repo.  Send PR's to update your row with status emoji's and comments)
+Add a row into this table with a link to your project repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
 
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
@@ -83,7 +82,7 @@ and [a whole bunch more emojis](https://gist.github.com/rxaviers/7360908) for fu
 
 ### Homework Check-Off 2
 
-(send a Pull Request adding a row with your name and a link to your homework repo.  Send PR's to update your row with status emoji's and comments)
+Add a row into this table with a link to your homework repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
 
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
@@ -92,7 +91,7 @@ and [a whole bunch more emojis](https://gist.github.com/rxaviers/7360908) for fu
 
 ### Project Check-Off 2
 
-(send a Pull Request adding a row with your name and a link to your project repo.  Send PR's to update your row with status emoji's and comments)
+Add a row into this table with a link to your project repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
 
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
@@ -114,7 +113,7 @@ and [a whole bunch more emojis](https://gist.github.com/rxaviers/7360908) for fu
 
 ### Homework Check-Off 3
 
-(send a Pull Request adding a row with your name and a link to your homework repo.  Send PR's to update your row with status emoji's and comments)
+Add a row into this table with a link to your homework repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
 
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
@@ -123,7 +122,7 @@ and [a whole bunch more emojis](https://gist.github.com/rxaviers/7360908) for fu
 
 ### Project Check-Off 3
 
-(send a Pull Request adding a row with your name and a link to your project repo.  Send PR's to update your row with status emoji's and comments)
+Add a row into this table with a link to your project repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
 
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
