@@ -40,9 +40,9 @@ coaches
 | :question: | student | need help (after asking your fellow students!) | 
 | :white_check_mark: | student | think it's done | 
 | :white_check_mark: | coaches | homework is checked and OK |
-| :warning: | coaches | homework has a few issues, see comments and send a message on slack |
-| :shipit: | coaches | we've posted an answer to your question  | 
-| :star2: | coaches | you did something awesome |
+| :warning: | coaches (and peers) | homework has a few issues, see comments and send a message on slack |
+| :shipit: | coaches (and peers) | we've posted an answer to your question  | 
+| :star2: | coaches (and peers) | you did something awesome |
 
 and [a whole bunch more emojis](https://gist.github.com/rxaviers/7360908) for fun.
 
@@ -72,6 +72,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 
 ### Student Notes 1
 
+put links to helpful resources & examples, problems you've encountered, answers to each others questions, anything you'll all find helpful!
 
 ### Coach Notes 1 
 
