@@ -10,7 +10,7 @@ materials
 
 coaches
 * [Evan Cole](https://github.com/colevandersWands)
-* [Tim Nielens]()
+* [Tim Nielens](https://github.com/montrivo)
 
 ### Index
 * [emoji dictionary](#emoji-dictionary)
