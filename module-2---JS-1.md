@@ -7,6 +7,7 @@ materials
     * fork this repo to complete the assignments on your account
 * [cross-module project pt. 1](https://github.com/be-hacking-hyf/cross-module-1)
     * fork this repo to complete the project on your account
+* [slido](https://www.sli.do) for in-class polling - code: ```#7492```
 
 coaches
 * [Evan Cole](https://github.com/colevandersWands)
@@ -15,17 +16,20 @@ coaches
 ### Index
 * [emoji dictionary](#emoji-dictionary)
 * [week 1](#week-1)
-    * [homework check-off 1](#homework-check-off-1)
+    * [javascript homework 1](#javascript-homework-1)
+    * [git & github homework 1](#git-and-github-homework-1)
     * [project check-off 1](#project-check-off-1)
     * [student notes 1](#student-notes-1)
     * [coach notes 1](#coach-notes-1)
 * [week 2](#week-2)
-    * [homework check-off 2](#homework-check-off-2)
+    * [javascript homework 2](#javascript-homework-2)
+    * [git & github homework 2](#git-and-github-homework-2)
     * [project check-off 2](#project-check-off-2)
     * [student notes 2](#student-notes-2)
     * [coach notes 2](#coach-notes-2)
 * [week 3](#week-3)
-    * [homework check-off 3](#homework-check-off-3)
+    * [javascript homework 3](#javascript-homework-3)
+    * [git & github homework 3](#git-and-github-homework-3)
     * [project check-off 3](#project-check-off-3)
     * [student notes 3](#student-notes-3)
     * [coach notes 3](#coach-notes-3)
@@ -53,13 +57,25 @@ and [a whole bunch more emojis](https://gist.github.com/rxaviers/7360908) for fu
 ## Week 1
 
 
-### Homework Check-Off 1
+### JavaScript Homework 1
 
 Add a row into this table with a link to your homework repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
 
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
 | [Star Student](https://www.badgerbadgerbadger.com) | :question: | I'm having trouble with ```const``` vs. ```var``` | :shipit: | check out [this video](https://tylermcginnis.com/var-let-const/) |
+
+
+### Git and GitHub Homework 1
+
+Add a row into this table with your bio in your fork of this class-5 repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look.
+
+Let us know in your comment how it's going with the LearnGitBranching exercises.  There's nothing to turn in, it's only important that you understand the exercises
+.
+|  | your Emoji | your comments | coach emoji | coach comments |
+| --- | --- | --- | --- | --- |
+| [Star Student](https://www.badgerbadgerbadger.com) | :question: | I'm having trouble with ```const``` vs. ```var``` | :shipit: | check out [this video](https://tylermcginnis.com/var-let-const/) |
+
 
 ### Project Check-Off 1
 
@@ -84,7 +100,7 @@ put links to helpful resources & examples, problems you've encountered, answers 
 ## Week 2
 
 
-### Homework Check-Off 2
+### JavaScript Homework 2
 
 Add a row into this table with a link to your homework repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
 
@@ -115,7 +131,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 ## Week 3
 
 
-### Homework Check-Off 3
+### JavaScript Homework 3
 
 Add a row into this table with a link to your homework repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
 
@@ -145,5 +161,3 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 ___
 ___
 ### <a href="https://hackyourfuture.be" target="_blank"><img src="https://pbs.twimg.com/profile_images/984474625009741824/Bs_qKx6-_400x400.jpg" width="100" height="100"></img></a>
-
-___
