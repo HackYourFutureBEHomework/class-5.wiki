@@ -1,6 +1,39 @@
 # JavaScript 1
 
-materials
+hi all, this is your home page for JS 1.  It's yours to edit as you like
+
+### Index
+* [shared notes](#shared-notes)
+* [materials & coaches](#materials-and-coaches)
+* [emoji dictionary](#emoji-dictionary)
+* [week 1](#week-1)
+    * [javascript homework 1](#javascript-homework-1)
+    * [git & github homework 1](#git-and-github-homework-1)
+    * [project check-off 1](#project-check-off-1)
+* [week 2](#week-2)
+    * [javascript homework 2](#javascript-homework-2)
+    * [git & github homework 2](#git-and-github-homework-2)
+    * [project check-off 2](#project-check-off-2)
+* [week 3](#week-3)
+    * [javascript homework 3](#javascript-homework-3)
+    * [git & github homework 3](#git-and-github-homework-3)
+    * [project check-off 3](#project-check-off-3)
+
+---
+
+
+## shared notes
+
+
+> put links to helpful resources & examples, problems you've encountered, answers to each others questions, anything you'll find helpful!
+
+
+[TOP](#javascript-1)
+
+---
+
+## materials and coaches
+
 * JavaScript 1: [beta](https://github.com/be-hacking-hyf/javascrpt-1) (the one you used in class), [original](https://github.com/HackYourFutureBelgium/JavaScript1) (the standard HYF JS1)
     * do not fork this repo, we'll be updating it regularly 
 * [homeworks template repo](https://github.com/be-hacking-hyf/javascript-1-homework)
@@ -8,31 +41,11 @@ materials
 * [cross-module project pt. 1](https://github.com/be-hacking-hyf/cross-module-1)
     * fork this repo to complete the project on your account
 * [slido](https://www.sli.do) for in-class polling - code: ```#7492```
-
-coaches
-* [Evan Cole](https://github.com/colevandersWands)
-* [Tim Nielens](https://github.com/montrivo)
-
-### Index
-* [emoji dictionary](#emoji-dictionary)
-* [week 1](#week-1)
-    * [javascript homework 1](#javascript-homework-1)
-    * [git & github homework 1](#git-and-github-homework-1)
-    * [project check-off 1](#project-check-off-1)
-    * [student notes 1](#student-notes-1)
-    * [coach notes 1](#coach-notes-1)
-* [week 2](#week-2)
-    * [javascript homework 2](#javascript-homework-2)
-    * [git & github homework 2](#git-and-github-homework-2)
-    * [project check-off 2](#project-check-off-2)
-    * [student notes 2](#student-notes-2)
-    * [coach notes 2](#coach-notes-2)
-* [week 3](#week-3)
-    * [javascript homework 3](#javascript-homework-3)
-    * [git & github homework 3](#git-and-github-homework-3)
-    * [project check-off 3](#project-check-off-3)
-    * [student notes 3](#student-notes-3)
-    * [coach notes 3](#coach-notes-3)
+* coaches
+    * [Tim Nielens](https://github.com/montrivo)   
+    * [Evan Cole](https://github.com/colevandersWands)
+  
+[TOP](#javascript-1)
 
 ---
 
@@ -86,12 +99,6 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | Star Student | :question: | how are ```onclick``` and ```id``` different? | :shipit: | [onclick](https://www.w3schools.com/tags/ev_onclick.asp) makes an element do something, the ```id``` is just for finding the element later  |
 |  | | | | |
 
-### Student Notes 1
-
-put links to helpful resources & examples, problems you've encountered, answers to each others questions, anything you'll all find helpful!
-
-### Coach Notes 1 
-
 
 [TOP](#javascript-1)
 
@@ -118,11 +125,6 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | Star Student | :question: | how are ```onclick``` and ```id``` different? | :shipit: | [onclick](https://www.w3schools.com/tags/ev_onclick.asp) makes an element do something, the ```id``` is just for finding the element later  |
 |  | | | | |
 
-### Student Notes 2
-
-
-### Coach Notes 2
-
 
 [TOP](#javascript-1)
 
@@ -148,11 +150,6 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | --- | --- | --- | --- | --- |
 | Star Student | :question: | how are ```onclick``` and ```id``` different? | :shipit: | [onclick](https://www.w3schools.com/tags/ev_onclick.asp) makes an element do something, the ```id``` is just for finding the element later  |
 |  | | | | |
-
-### Student Notes 3
-
-
-### Coach Notes 3
 
 
 [TOP](#javascript-1)
