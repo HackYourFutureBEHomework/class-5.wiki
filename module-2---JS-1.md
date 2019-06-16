@@ -12,6 +12,7 @@ melrose
 > Ebru 
 > Nelson
 > Ramzi
+> Aimal
 ### Index
 * [shared notes](#shared-notes)
 * [materials & coaches](#materials-and-coaches)
