@@ -13,6 +13,7 @@ melrose
 > Nelson
 > Ramzi
 > Aimal
+> Heghine
 ### Index
 * [shared notes](#shared-notes)
 * [materials & coaches](#materials-and-coaches)
@@ -96,7 +97,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [melrose](https://github.com/bockarie/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [kelemu](https://github.com/kelemu/javascript-1-homework/tree/master/week-1) |  |  |  |  |
-| [Ebru](https://github.com/ebruispir/javascript-1-homework/tree/master/week-1) |  |  |  |  |
+
 
 
 
