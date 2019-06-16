@@ -87,7 +87,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
-| Berihu | 😄  | --- | --- | --- |
+| [Berihu](https://github.com/berihugebre/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Saliha](https://github.com/saliha54/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
 | [Rahime](https://github.com/rcmzyldz/javascript-1-homework/tree/master/week-1) |  |  |  |  |
@@ -95,8 +95,6 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Hakan](https://github.com/hakanErgin/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [melrose](https://github.com/bockarie/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-1) |  |  |  |  |
-| [Ebru](https://github.com/ebruispir/javascript-1-homework/tree/master/week-1) |  |  |  |  |
-
 
 
 
