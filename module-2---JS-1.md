@@ -9,7 +9,6 @@ hi all, this is your home page for JS 1.  It's yours to edit as you like
 melrose
 > Harun 
 >Rahime 
-> Heghine
 > Ebru 
 > Nelson
 > Ramzi
@@ -96,6 +95,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Hakan](https://github.com/hakanErgin/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [melrose](https://github.com/bockarie/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-1) |  |  |  |  |
+| [kelemu](https://github.com/kelemu/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 
 
 
