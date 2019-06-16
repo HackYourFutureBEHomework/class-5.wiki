@@ -10,6 +10,7 @@ melrose
 > Harun 
 >Rahime 
 > Ebru 
+> Nelson
 ### Index
 * [shared notes](#shared-notes)
 * [materials & coaches](#materials-and-coaches)
