@@ -104,7 +104,10 @@ Let us know in your comment how it's going with the [LearnGitBranching exercises
 
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
-| [Star Student](https://www.badgerbadgerbadger.com) | :question: | I'm having trouble with ```const``` vs. ```var``` | :shipit: | check out [this video](https://tylermcginnis.com/var-let-const/) |
+| [Star Student](https://www.badgerbadgerbadger.com) | :question: | I'm having trouble with ```const``` vs. ```var``` | 
+:shipit: | check out [this video](https://tylermcginnis.com/var-let-const/) |
+| [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
+
 
 ### Project Check-Off 1
 
@@ -113,6 +116,8 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
 | Star Student | :question: | how are ```onclick``` and ```id``` different? | :shipit: | [onclick](https://www.w3schools.com/tags/ev_onclick.asp) makes an element do something, the ```id``` is just for finding the element later  |
+| [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
+
 |  | | | | |
 
 
