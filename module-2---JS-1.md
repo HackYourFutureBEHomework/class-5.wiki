@@ -91,6 +91,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
 | [Rahime](https://github.com/rcmzyldz/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Harun](https://github.com/prgrmfl/javascript-1-homework) |  |  |  |  |
+| [Hakan](https://github.com/hakanErgin/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 
 
 
