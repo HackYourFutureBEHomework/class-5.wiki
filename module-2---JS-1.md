@@ -89,6 +89,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | Berihu | 😄  | --- | --- | --- |
 | [Saliha](https://github.com/saliha54/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
+| [Rahime](https://github.com/rcmzyldz/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 
 
 
