@@ -1,15 +1,12 @@
 # JavaScript 1
 
 hi all, this is your home page for JS 1.  It's yours to edit as you like
-
+>kelemu
 > Evan
 >Saliha
 >Jamal
 >Hakan
 melrose
-> Fatma 
->Rahime
->Nelson
 ### Index
 * [shared notes](#shared-notes)
 * [materials & coaches](#materials-and-coaches)
