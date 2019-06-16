@@ -8,8 +8,7 @@ hi all, this is your home page for JS 1.  It's yours to edit as you like
 >Hakan
 melrose
 > Fatma 
-> Harun
-
+>Rahime
 ### Index
 * [shared notes](#shared-notes)
 * [materials & coaches](#materials-and-coaches)
