@@ -4,6 +4,7 @@ hi all, this is your home page for JS 1.  It's yours to edit as you like
 
 > Evan
 >Saliha
+>Jamal
 
 ### Index
 * [shared notes](#shared-notes)
