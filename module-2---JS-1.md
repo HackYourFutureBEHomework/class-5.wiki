@@ -83,7 +83,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 
 Add a row into this table with your bio in your fork of this class-5 repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look.
 
-Let us know in your comment how it's going with the LearnGitBranching exercises.  There's nothing to turn in, it's only important that you understand the exercises
+Let us know in your comment how it's going with the [LearnGitBranching exercises](https://learngitbranching.js.org).  There's nothing to turn in, it's only important that you understand the exercises
 .  
 
 |  | your Emoji | your comments | coach emoji | coach comments |
