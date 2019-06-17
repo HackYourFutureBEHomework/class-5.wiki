@@ -122,7 +122,7 @@ Let us know in your comment how it's going with the [LearnGitBranching exercises
 | [Berihu](https://github.com/berihugebre/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Hakan](https://github.com/hakanErgin/javascript-1-homework/tree/master/week-1) |  |  |  |  |
-| [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-2) |  |  |  |  |
+| [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 
 
 ### Project Check-Off 1
@@ -157,7 +157,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 |  | | | | |
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Berihu](https://github.com/berihugebre/javascript-1-homework/tree/master/week-1) |  |  |  |  |
-
+| [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-2) |  |  |  |  |
 ### Project Check-Off 2
 
 Add a row into this table with a link to your project repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
@@ -168,7 +168,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 |  | | | | |
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Berihu](https://github.com/berihugebre/javascript-1-homework/tree/master/week-1) |  |  |  |  |
-| [Nelson](https://github.com/berihugebre/javascript-1-homework/tree/master/week-3) |  |  |  |  |
+| [Nelson](https://github.com/NelsonNaja/javascript-1-homework/) |  |  |  |  |
 
 [TOP](#javascript-1)
 
@@ -188,6 +188,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 |  | | | | |
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Berihu](https://github.com/berihugebre/javascript-1-homework/tree/master/week-1) |  |  |  |  |
+
 ### Project Check-Off 3
 
 Add a row into this table with a link to your project repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
