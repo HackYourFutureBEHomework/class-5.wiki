@@ -102,6 +102,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Mesut](https://github.com/Efiloglu/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Heghine](https://github.com/Heghine/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
+| [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 
 
 
@@ -119,6 +120,7 @@ Let us know in your comment how it's going with the [LearnGitBranching exercises
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Berihu](https://github.com/berihugebre/javascript-1-homework/tree/master/week-1) |  |  |  |  |
+| [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 
 
 ### Project Check-Off 1
@@ -131,6 +133,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Berihu](https://github.com/berihugebre/javascript-1-homework/tree/master/week-1) |  |  |  |  |
+| [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 
 
 [TOP](#javascript-1)
