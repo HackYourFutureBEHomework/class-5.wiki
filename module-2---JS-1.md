@@ -122,7 +122,7 @@ Let us know in your comment how it's going with the [LearnGitBranching exercises
 | [Berihu](https://github.com/berihugebre/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Hakan](https://github.com/hakanErgin/javascript-1-homework/tree/master/week-1) |  |  |  |  |
-| [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-1) |  |  |  |  |
+| [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-1) | :wavy_dash: |  |  |  |
 
 
 ### Project Check-Off 1
