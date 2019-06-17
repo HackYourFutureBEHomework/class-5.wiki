@@ -88,7 +88,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
-| [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
+| [Jamal](https://github.com/jamalayubi/javascript-1-homework) | :wavy_dash: | Start reading about JS |  |  |
 | [Berihu](https://github.com/berihugebre/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Saliha](https://github.com/saliha54/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
@@ -124,7 +124,6 @@ Let us know in your comment how it's going with the [LearnGitBranching exercises
 | [Hakan](https://github.com/hakanErgin/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Nelson](https://github.com/NelsonNaja/firt-Github-HomeWork_1) | :wavy_dash: |  |  |  |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
-| --- | --- | --- | --- | --- |
 
 
 ### Project Check-Off 1
@@ -141,7 +140,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | [Hakan](https://github.com/hakanErgin/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Nelson](https://github.com/NelsonNaja/javascript-1-cross-module/tree/master/week-1) |  |  |  |  |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
-| --- | --- | --- | --- | --- |
+
 
 
 [TOP](#javascript-1)
@@ -175,7 +174,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | [Berihu](https://github.com/berihugebre/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Nelson](https://github.com/NelsonNaja/javascript-1-homework/) |  |  |  |  |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
-| --- | --- | --- | --- | --- |
+
 
 [TOP](#javascript-1)
 
@@ -196,7 +195,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Berihu](https://github.com/berihugebre/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-3) |  |  |  |  |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
-| --- | --- | --- | --- | --- |
+
 ### Project Check-Off 3
 
 Add a row into this table with a link to your project repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
@@ -209,7 +208,6 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | [Berihu](https://github.com/berihugebre/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Nelson](https://github.com/NelsonNaja/javascript-1-homework/) |  |  |  |  |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
-| --- | --- | --- | --- | --- |
 
 [TOP](#javascript-1)
 
