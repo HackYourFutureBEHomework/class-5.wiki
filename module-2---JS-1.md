@@ -89,7 +89,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) | :wavy_dash: | Start reading about JS |  |  |
-| [Berihu](https://github.com/berihugebre/javascript-1-homework/tree/master/week-1) |  |  |  |  |
+| [Berihu](https://github.com/berihugebre/javascript-1-homework/tree/master/week-1) | :wavy_dash: |  |  |  |
 | [Saliha](https://github.com/saliha54/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
 | [Rahime](https://github.com/rcmzyldz/javascript-1-homework/tree/master/week-1) |  |  |  |  |
@@ -119,7 +119,7 @@ Let us know in your comment how it's going with the [LearnGitBranching exercises
 :shipit: | check out [this video](https://tylermcginnis.com/var-let-const/) |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
-| [Berihu](https://github.com/Berihugebre/first-github-homework) |  |  |  |  |
+| [Berihu](https://github.com/Berihugebre/first-github-homework) | :wavy_dash: |  |  |  |
 | [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Hakan](https://github.com/hakanErgin/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Nelson](https://github.com/NelsonNaja/firt-Github-HomeWork_1) | :wavy_dash: |  |  |  |
@@ -135,7 +135,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | Star Student | :question: | how are ```onclick``` and ```id``` different? | :shipit: | [onclick](https://www.w3schools.com/tags/ev_onclick.asp) makes an element do something, the ```id``` is just for finding the element later  |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
-| [Berihu](https://github.com/Berihugebre/javascript-1-cross-module) |  |  |  |  |
+| [Berihu](https://github.com/Berihugebre/javascript-1-cross-module) |:wavy_dash: |  |  |  |
 | [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Hakan](https://github.com/hakanErgin/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Nelson](https://github.com/NelsonNaja/javascript-1-cross-module/tree/master/week-1) |  |  |  |  |
