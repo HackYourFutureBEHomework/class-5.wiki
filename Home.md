@@ -1,1 +1,218 @@
-Welcome to the class-5 wiki!
+# JavaScript 1
+
+hi all, this is your home page for JS 1.  It's yours to edit as you like
+>kelemu
+> Evan
+>Saliha
+>Jamal
+>Hakan
+melrose
+> Harun 
+>Rahime 
+> Ebru 
+> Nelson
+> Ramzi
+> Aimal
+> Heghine
+### Index
+* [shared notes](#shared-notes)
+* [materials & coaches](#materials-and-coaches)
+* [emoji dictionary](#emoji-dictionary)
+* [week 1](#week-1)
+    * [javascript homework 1](#javascript-homework-1)
+    * [git & github homework 1](#git-and-github-homework-1)
+    * [project check-off 1](#project-check-off-1)
+* [week 2](#week-2)
+    * [javascript homework 2](#javascript-homework-2)
+    * [git & github homework 2](#git-and-github-homework-2)
+    * [project check-off 2](#project-check-off-2)
+* [week 3](#week-3)
+    * [javascript homework 3](#javascript-homework-3)
+    * [git & github homework 3](#git-and-github-homework-3)
+    * [project check-off 3](#project-check-off-3)
+
+---
+
+
+## shared notes
+
+
+> put links to helpful resources & examples, problems you've encountered, answers to each others questions, anything you'll find helpful!
+
+
+[TOP](#javascript-1)
+
+---
+
+## materials and coaches
+
+* JavaScript 1: [beta](https://github.com/be-hacking-hyf/javascrpt-1) (the one you used in class), [original](https://github.com/HackYourFutureBelgium/JavaScript1) (the standard HYF JS1)
+    * do not fork this repo, we'll be updating it regularly 
+* [homeworks template repo](https://github.com/be-hacking-hyf/javascript-1-homework)
+    * fork this repo to complete the assignments on your account
+* [cross-module project pt. 1](https://github.com/be-hacking-hyf/cross-module-1)
+    * fork this repo to complete the project on your account
+* [slido](https://www.sli.do) for in-class polling - code: ```#7492```
+* coaches
+    * [Tim Nielens](https://github.com/montrivo)   
+    * [Evan Cole](https://github.com/colevandersWands)
+  
+[TOP](#javascript-1)
+
+---
+
+## Emoji Dictionary
+
+| emoji | who uses it | meaning |
+| --- | --- | --- |
+|  :wavy_dash: | student | started, in progress  | 
+| :question: | student | need help (after asking your fellow students!) | 
+| :green_heart: | student | think it's done | 
+| :green_heart: | coaches | homework is checked and OK |
+| :warning: | coaches (and peers) | homework has a few issues, see comments and send a message on slack |
+| :shipit: | coaches (and peers) | we've posted an answer to your question  | 
+| :star2: | coaches (and peers) | you did something awesome |
+
+and [a whole bunch more emojis](https://gist.github.com/rxaviers/7360908) for fun.
+
+[TOP](#javascript-1)
+
+---
+
+## Week 1
+
+
+### JavaScript Homework 1
+
+Add a row into this table with a link to your homework repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
+
+|  | your Emoji | your comments | coach emoji | coach comments |
+| --- | --- | --- | --- | --- |
+| [Jamal](https://github.com/jamalayubi/javascript-1-homework) | :wavy_dash: | Start reading about JS |  |  |
+| [Berihu](https://github.com/berihugebre/javascript-1-homework/tree/master/week-1) | :wavy_dash: |  |  |  |
+| [Saliha](https://github.com/saliha54/javascript-1-homework/tree/master/week-1) |  |  |  |  |
+| [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
+| [Rahime](https://github.com/rcmzyldz/javascript-1-homework/tree/master/week-1) |  |  |  |  |
+| [Harun](https://github.com/prgrmfl/javascript-1-homework) |  |  |  |  |
+| [Hakan](https://github.com/hakanErgin/javascript-1-homework/tree/master/week-1) | :wavy_dash: |  |  |  |
+| [melrose](https://github.com/bockarie/javascript-1-homework/tree/master/week-1) |  |  |  |  |
+| [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-1) | :wavy_dash: | I'm working on it|  |  |
+| [kelemu](https://github.com/kelemu/javascript-1-homework/tree/master/week-1) |  |  |  |  |
+| [Ebru](https://github.com/ebruispir/javascript-1-homework/tree/master/week-1) | :wavy_dash: |  |  |  |
+| [Mesut](https://github.com/Efiloglu/javascript-1-homework/tree/master/week-1) |  |  |  |  |
+| [Heghine](https://github.com/Heghine/javascript-1-homework/tree/master/week-1) |  |  |  |  |
+| [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
+| [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
+
+
+
+### Git and GitHub Homework 1
+
+Add a row into this table with your bio in your fork of [the class-5 repo](https://github.com/HackYourFutureBEHomework/class-5/tree/master/bios).  Let us know on slack or with a mention when you've updated your line and need us to take a look.
+
+Let us know in your comment how it's going with the [LearnGitBranching exercises](https://learngitbranching.js.org).  There's nothing to turn in, it's only important that you understand the exercises
+.  
+
+|  | your Emoji | your comments | coach emoji | coach comments |
+| --- | --- | --- | --- | --- |
+| [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
+| [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
+| [Berihu](https://github.com/Berihugebre/first-github-homework) | :wavy_dash: |  |  |  |
+| [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
+| [Hakan]() |  |  |  |  |
+| [Nelson](https://github.com/NelsonNaja/firt-Github-HomeWork_1) | :green_heart:  |I finished the homework <br> but I need to read more about Git. |  |  |
+| [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
+
+
+### Project Check-Off 1
+
+Add a row into this table with a link to your project repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
+
+|  | your Emoji | your comments | coach emoji | coach comments |
+| --- | --- | --- | --- | --- |
+| [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
+| [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
+| [Berihu](https://github.com/Berihugebre/javascript-1-cross-module) |:wavy_dash: |  |  |  |
+| [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
+| [Hakan](https://github.com/hakanErgin/javascript-1-cross-module) |  |  |  |  |
+| [Nelson](https://github.com/NelsonNaja/javascript-1-cross-module/tree/master/week-1) |:wavy_dash:|  |  |  |
+| [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
+
+
+
+[TOP](#javascript-1)
+
+---
+
+## Week 2
+
+
+### JavaScript Homework 2
+
+Add a row into this table with a link to your homework repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
+
+|  | your Emoji | your comments | coach emoji | coach comments |
+| --- | --- | --- | --- | --- |
+| Star Student | :question: | I'm having trouble with ```const``` vs. ```var``` | :shipit: | check out [this video](https://tylermcginnis.com/var-let-const/) |
+|  | | | | |
+| [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
+| [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-2) |  |  |  |  |
+| [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
+| [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
+
+### Project Check-Off 2
+
+Add a row into this table with a link to your project repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
+
+|  | your Emoji | your comments | coach emoji | coach comments |
+| --- | --- | --- | --- | --- |
+| Star Student | :question: | how are ```onclick``` and ```id``` different? | :shipit: | [onclick](https://www.w3schools.com/tags/ev_onclick.asp) makes an element do something, the ```id``` is just for finding the element later  |
+|  | | | | |
+| [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
+| [Nelson](https://github.com/NelsonNaja/javascript-1-homework/) |  |  |  |  |
+| [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
+| [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
+
+
+
+[TOP](#javascript-1)
+
+---
+
+## Week 3
+
+
+### JavaScript Homework 3
+
+Add a row into this table with a link to your homework repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
+
+|  | your Emoji | your comments | coach emoji | coach comments |
+| --- | --- | --- | --- | --- |
+| Star Student | :question: | I'm having trouble with ```const``` vs. ```var``` | :shipit: | check out [this video](https://tylermcginnis.com/var-let-const/) |
+|  | | | | |
+| [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
+| [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-3) |  |  |  |  |
+| [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
+| [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
+
+
+### Project Check-Off 3
+
+Add a row into this table with a link to your project repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
+
+|  | your Emoji | your comments | coach emoji | coach comments |
+| --- | --- | --- | --- | --- |
+| Star Student | :question: | how are ```onclick``` and ```id``` different? | :shipit: | [onclick](https://www.w3schools.com/tags/ev_onclick.asp) makes an element do something, the ```id``` is just for finding the element later  |
+|  | | | | |
+| [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
+| [Nelson](https://github.com/NelsonNaja/javascript-1-homework/) |  |  |  |  |
+| [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
+| [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
+
+
+[TOP](#javascript-1)
+
+
+___
+___
+### <a href="https://hackyourfuture.be" target="_blank"><img src="https://pbs.twimg.com/profile_images/984474625009741824/Bs_qKx6-_400x400.jpg" width="100" height="100"></img></a>
