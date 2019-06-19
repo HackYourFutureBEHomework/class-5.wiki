@@ -120,7 +120,7 @@ Let us know in your comment how it's going with the [LearnGitBranching exercises
 | [Berihu](https://github.com/Berihugebre/first-github-homework) | :wavy_dash: |  |  |  |
 | [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Hakan]() |  |  |  |  |
-| [Nelson](https://github.com/NelsonNaja/class-5/blob/master/bios/nelson.md) | :green_heart:  | I sent a PullRequest <br> with my Bio|  |  |
+| [Nelson](https://github.com/NelsonNaja/class-5/blob/master/bios/nelson.md) | :green_heart:  | I sent a PullRequest <br> with my Bio| :green_heart: | Merged! [check it out](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/nelson.md) |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
 
 
