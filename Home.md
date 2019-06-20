@@ -122,6 +122,8 @@ Let us know in your comment how it's going with the [LearnGitBranching exercises
 | [Hakan]() |  |  |  |  |
 | [Nelson](https://github.com/NelsonNaja/firt-Github-HomeWork_1) | :green_heart:  |I finished the homework <br> but I need to read more about Git. | :green_heart:  | Merged! [check it out](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/nelson.md) |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
+| [Kelemu](https://github.com/kelemu-2019/class-5/blob/master/bios/kelemu.md) |:green_heart:  |  |  |  |
+
 
 
 ### Project Check-Off 1
