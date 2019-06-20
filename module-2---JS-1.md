@@ -94,7 +94,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
 | [Rahime](https://github.com/rcmzyldz/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Harun](https://github.com/prgrmfl/javascript-1-homework) |  |  |  |  |
-| [Hakan](https://github.com/hakanErgin/javascript-1-homework/tree/master/week-1) | :wavy_dash: |  |  |  |
+| [Hakan](https://github.com/hakanErgin/javascript-1-homework/) | :wavy_dash: |  |  |  |
 | [melrose](https://github.com/bockarie/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-1) | :wavy_dash: | I'm working on it|  |  |
 | [kelemu](https://github.com/kelemu/javascript-1-homework/tree/master/week-1) |  |  |  |  |
@@ -119,7 +119,7 @@ Let us know in your comment how it's going with the [LearnGitBranching exercises
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Berihu](https://github.com/Berihugebre/first-github-homework) | :wavy_dash: |  |  |  |
 | [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
-| [Hakan](https://github.com/hakanErgin/class-5) | :green_heart: | sent pull request |  |  |
+| [Hakan](https://github.com/hakanErgin/class-5/tree/master/bios) | :green_heart: | sent pull request |  |  |
 | [Nelson](https://github.com/NelsonNaja/class-5/blob/master/bios/nelson.md) | :green_heart:  | I sent a PullRequest <br> with my Bio| :green_heart: | Merged! [check it out](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/nelson.md) |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
 
@@ -134,7 +134,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Berihu](https://github.com/Berihugebre/javascript-1-cross-module) |:wavy_dash: |  |  |  |
 | [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
-| [Hakan](https://github.com/hakanErgin/javascript-1-cross-module/tree/master/week-1) |  |  |  |  |
+| [Hakan](https://github.com/hakanErgin/javascript-1-cross-module/) |  |  |  |  |
 | [Nelson](https://github.com/NelsonNaja/javascript-1-cross-module/tree/master/week-1) |:wavy_dash:|  |  |  |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
 
