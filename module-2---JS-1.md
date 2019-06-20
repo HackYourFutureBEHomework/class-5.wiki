@@ -89,7 +89,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) | :wavy_dash: | Start reading about JS |  |  |
-| [Berihu](https://github.com/berihugebre/javascript-1-homework/tree/master/week-1) | :wavy_dash: |  |  |  |
+| [Berihu](https://github.com/berihugebre/javascript-1-homework/tree/master/week-1) | :wavy_dash: |:green_heart:  |  |  |
 | [Saliha](https://github.com/saliha54/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
 | [Rahime](https://github.com/rcmzyldz/javascript-1-homework/tree/master/week-1) | :wavy_dash: |  |  |  |
