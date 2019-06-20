@@ -135,7 +135,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | [Berihu](https://github.com/Berihugebre/javascript-1-cross-module) |:wavy_dash: |  |  |  |
 | [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Hakan](https://github.com/hakanErgin/javascript-1-cross-module/) |  |  |  |  |
-| [Nelson](https://github.com/NelsonNaja/javascript-1-cross-module/tree/master/week-1) |:wavy_dash:|  |  |  |
+| [Nelson](https://github.com/NelsonNaja/javascript-1-cross-module) |:wavy_dash:|  |  |  |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
 | [Mesut](https://github.com/Efiloglu/javascript-1-cross-module) |:+1:|  |  |  |
 
