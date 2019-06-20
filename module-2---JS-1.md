@@ -96,7 +96,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Harun](https://github.com/prgrmfl/javascript-1-homework) |  |  |  |  |
 | [Hakan](https://github.com/hakanErgin/javascript-1-homework/) | :wavy_dash: |  |  |  |
 | [melrose](https://github.com/bockarie/javascript-1-homework/tree/master/week-1) |  |  |  |  |
-| [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-1) | :green_heart:  |I corrected it  | :warning:  | not quite!  there's failed assert in "how functions work". check the PR in your repo  |
+| [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-1) | :green_heart:  |I corrected it  | :green_heart:  | 🐢  |
 | [kelemu](https://github.com/kelemu/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Ebru](https://github.com/ebruispir/javascript-1-homework/tree/master/week-1) | :wavy_dash: |  |  |  |
 | [Mesut](https://github.com/Efiloglu/javascript-1-homework/tree/master/week-1) |  |  |  |  |
@@ -123,7 +123,7 @@ Let us know in your comment how it's going with the [LearnGitBranching exercises
 | [Nelson](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/nelson.md) | :green_heart:  | I sent a PullRequest <br> with my Bio| :green_heart: | Merged! [check it out](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/nelson.md) |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
 | [Mesut](https://github.com/Efiloglu/class-5/blob/master/bios/mesut.md) |:+1:| sent a pull request | :green_heart: | [all set!](https://github.com/hackyourfuturebehomework/class-5/blob/master/bios/mesut.md) |
- [Rahime](https://github.com/rcmzyildiz/class-5/tree/master/bios) | :green_heart: |  | :warning: | the bio should be in markdown or it will not look pretty.  and don't forget to send your PR! |
+ [Rahime](https://github.com/rcmzyildiz/class-5/tree/master/bios) | :green_heart: |  | ⚠️  | the bio should be in markdown or it will not look pretty.  and don't forget to send your PR! |
  [Heghine](https://github.com/HeghineB/class-5/tree/master/bios) | :green_heart: | sent  the pull request |
 
 ### Project Check-Off 1
