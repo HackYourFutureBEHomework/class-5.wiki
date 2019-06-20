@@ -123,7 +123,7 @@ Let us know in your comment how it's going with the [LearnGitBranching exercises
 | [Nelson](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/nelson.md) | :green_heart:  | I sent a PullRequest <br> with my Bio| :green_heart: | Merged! [check it out](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/nelson.md) |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
 | [Mesut](https://github.com/Efiloglu/class-5/blob/master/bios/mesut.md) |:+1:| sent a pull request |  |  |
-
+ [Rahime](https://github.com/rcmzyildiz/class-5/tree/master/bios) | :green_heart: |  |  |  |
 ### Project Check-Off 1
 
 Add a row into this table with a link to your project repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
