@@ -117,7 +117,7 @@ Let us know in your comment how it's going with the [LearnGitBranching exercises
 | --- | --- | --- | --- | --- |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
-| [Berihu](https://github.com/Berihugebre/first-github-homework) | :wavy_dash: |  |  |  |
+| [Berihu](https://github.com/Berihugebre/first-github-homework) | 💚  |pull request sent  |  |  |
 | [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Hakan](https://github.com/hakanErgin/class-5/tree/master/bios) | :green_heart: | sent pull request | :green_heart: | [you're in](https://github.com/hackyourfuturebehomework/class-5/tree/master/bios) |
 | [Nelson](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/nelson.md) | :green_heart:  | I sent a PullRequest <br> with my Bio| :green_heart: | Merged! [check it out](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/nelson.md) |
