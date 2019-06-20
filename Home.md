@@ -124,7 +124,7 @@ Let us know in your comment how it's going with the [LearnGitBranching exercises
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
 | [Kelemu](https://github.com/kelemu-2019/class-5/blob/master/bios/kelemu.md) |:green_heart:  |  | 💚  | [you're live](https://github.com/hackyourfuturebehomework/class-5/blob/master/bios/kelemu.md) |
 | mesut | | | 💚  | |
-|[ebru ](https://github.com/ebruispir/class-5/tree/master/bios)|:green_heart: | | 💚  | |
+|[Ebru ](https://github.com/ebruispir/class-5/tree/master/bios)|:green_heart: | | 💚  | |
 
 
 
