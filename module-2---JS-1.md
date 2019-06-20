@@ -124,6 +124,8 @@ Let us know in your comment how it's going with the [LearnGitBranching exercises
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
 | [Mesut](https://github.com/Efiloglu/class-5/blob/master/bios/mesut.md) |:+1:| sent a pull request | :green_heart: | [all set!](https://github.com/hackyourfuturebehomework/class-5/blob/master/bios/mesut.md) |
  [Rahime](https://github.com/rcmzyildiz/class-5/tree/master/bios) | :green_heart: |  | :warning: | the bio should be in markdown or it will not look pretty.  and don't forget to send your PR! |
+ [Heghine](https://github.com/HeghineB/class-5/tree/master/bios) | :green_heart: | sent  the pull request |
+
 ### Project Check-Off 1
 
 Add a row into this table with a link to your project repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
