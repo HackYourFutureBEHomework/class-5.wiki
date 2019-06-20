@@ -122,7 +122,7 @@ Let us know in your comment how it's going with the [LearnGitBranching exercises
 | [Hakan](https://github.com/hakanErgin/class-5/tree/master/bios) | :green_heart: | sent pull request |  |  |
 | [Nelson](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/nelson.md) | :green_heart:  | I sent a PullRequest <br> with my Bio| :green_heart: | Merged! [check it out](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/nelson.md) |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
-| [Mesut](https://github.com/Efiloglu/class-5/blob/master/bios/mesut.md) | :+1: : | sent pull request |  |  |
+| [Mesut](https://github.com/Efiloglu/class-5/blob/master/bios/mesut.md) |:+1:| sent pull request |  |  |
 
 ### Project Check-Off 1
 
