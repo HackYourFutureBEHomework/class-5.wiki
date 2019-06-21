@@ -135,7 +135,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | --- | --- | --- | --- | --- |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
-| [Berihu](https://github.com/Berihugebre/javascript-1-cross-module) |:question: | |  |  |
+| [Berihu](https://github.com/Berihugebre/javascript-1-cross-module) |:question: | it always console the discription of the object not name and link. I cant figure out the problem with if elase statment of print_deet function|  |  |
 | [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Hakan](https://github.com/hakanErgin/javascript-1-cross-module/) |  |  |  |  |
 | [Nelson](https://github.com/NelsonNaja/javascript-1-cross-module) |:wavy_dash:|  |  |  |
