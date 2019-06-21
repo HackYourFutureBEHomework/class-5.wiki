@@ -88,13 +88,13 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
-| [Jamal](https://github.com/jamalayubi/javascript-1-homework) | :wavy_dash: | Start reading about JS |  |  |
+| [Jamal](https://github.com/jamalayubi/javascript-1-homework) | :wavy_dash: | Start reading about JS | :shipit:   | (check for my pull request)  |
 | [Berihu](https://github.com/berihugebre/javascript-1-homework/tree/master/week-1) | :green_heart: | PR merged. Thank you  | :green_heart:  | all good!  I left two little comment for you in the PR  |
 | [Saliha](https://github.com/saliha54/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
 | [Rahime](https://github.com/rcmzyldz/javascript-1-homework/tree/master/week-1) | :wavy_dash: |  |  |  |
 | [Harun](https://github.com/prgrmfl/javascript-1-homework) | 〰️  |  |  |  |
-| [Hakan](https://github.com/hakanErgin/javascript-1-homework/) | :green_heart: |  |  |  |
+| [Hakan](https://github.com/hakanErgin/javascript-1-homework/) | :green_heart: |  | :warning:  | for the single and double line multiple assignments, the goal is to solve the same problem two different ways  |
 | [melrose](https://github.com/bockarie/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-1) | :green_heart:  |I corrected it  | :green_heart:  | 🐢  |
 | [kelemu](https://github.com/kelemu-2019/javascript-1-homework/tree/master/week-1) |:wavy_dash:  |  |  |  |
