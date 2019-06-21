@@ -93,12 +93,12 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Saliha](https://github.com/saliha54/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
 | [Rahime](https://github.com/rcmzyldz/javascript-1-homework/tree/master/week-1) | :wavy_dash: |  |  |  |
-| [Harun](https://github.com/prgrmfl/javascript-1-homework) |  |  |  |  |
+| [Harun](https://github.com/prgrmfl/javascript-1-homework) | 〰️  |  |  |  |
 | [Hakan](https://github.com/hakanErgin/javascript-1-homework/) | :wavy_dash: |  |  |  |
 | [melrose](https://github.com/bockarie/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-1) | :green_heart:  |I corrected it  | :green_heart:  | 🐢  |
 | [kelemu](https://github.com/kelemu-2019/javascript-1-homework/tree/master/week-1) |:wavy_dash:  |  |  |  |
-| [Ebru](https://github.com/ebruispir/javascript-1-homework/tree/master/week-1) | :wavy_dash: |  |  |  |
+| [Ebru](https://github.com/ebruispir/javascript-1-homework/tree/master/week-1) | 💚  |  |  |  |
 | [Mesut](https://github.com/Efiloglu/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Heghine](https://github.com/Heghine/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
