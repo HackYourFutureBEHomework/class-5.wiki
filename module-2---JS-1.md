@@ -1,4 +1,4 @@
-# JavaScript 1 --   **************** [Plesase go the Official Page of this Wiki](https://github.com/HackYourFutureBEHomework/class-5/wiki)  ****************
+# JavaScript 1
 
 hi all, this is your home page for JS 1.  It's yours to edit as you like
 >kelemu
