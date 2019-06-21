@@ -92,7 +92,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Berihu](https://github.com/berihugebre/javascript-1-homework/tree/master/week-1) | :wavy_dash: |  |  |  |
 | [Saliha](https://github.com/saliha54/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
-| [Rahime](https://github.com/rcmzyldz/javascript-1-homework/tree/master/week-1) |  |  |  |  |
+| [Rahime](https://github.com/rcmzyldz/javascript-1-homework/tree/master/week-1) |:wavy_dash: |  |  |  |
 | [Harun](https://github.com/prgrmfl/javascript-1-homework) |  :wavy_dash:  |  |  |  |
 | [Hakan](https://github.com/hakanErgin/javascript-1-homework/tree/master/week-1) | :wavy_dash: |  |  |  |
 | [melrose](https://github.com/bockarie/javascript-1-homework/tree/master/week-1) |  |  |  |  |
@@ -126,7 +126,7 @@ Let us know in your comment how it's going with the [LearnGitBranching exercises
 | mesut | | | 💚  | |
 |[Ebru ](https://github.com/ebruispir/class-5/tree/master/bios)|:green_heart: | | 💚  | |
 |[Harun](https://github.com/prgrmfl/class-5/blob/master/bios/harun.md)| :green_heart: |  |  |  |
-
+|[Rahime ](https://github.com/rcmzyldz/class-5/tree/master/bios)|:green_heart: | |   | |
 
 
 ### Project Check-Off 1
