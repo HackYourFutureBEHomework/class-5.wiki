@@ -106,6 +106,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 
 
 
+
 ### Git and GitHub Homework 1
 
 Add a row into this table with your bio in your fork of [the class-5 repo](https://github.com/HackYourFutureBEHomework/class-5/tree/master/bios).  Let us know on slack or with a mention when you've updated your line and need us to take a look.
@@ -117,15 +118,18 @@ Let us know in your comment how it's going with the [LearnGitBranching exercises
 | --- | --- | --- | --- | --- |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
-| [Berihu](https://github.com/Berihugebre/first-github-homework) | 💚  |pull request sent  | 💚  |  |
+| [Berihu](https://github.com/Berihugebre/first-github-homework) | 💚  |  | 💚  | [all done!](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/Berihu.md) |
 | [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Hakan](https://github.com/hakanErgin/class-5/tree/master/bios) | :green_heart: | sent pull request | :green_heart: | [you're in](https://github.com/hackyourfuturebehomework/class-5/tree/master/bios) |
-| [Nelson](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/nelson.md) | :green_heart:  | I sent a PullRequest <br> with my Bio| :green_heart: | Merged! [check it out](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/nelson.md) |
+| [Nelson](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/nelson.md) | :green_heart:  |I finished the homework <br> but I need to read more about Git. | :green_heart:  | Merged! [check it out](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/nelson.md) |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
 | [Mesut](https://github.com/Efiloglu/class-5/blob/master/bios/mesut.md) |:+1:| sent a pull request | :green_heart: | [all set!](https://github.com/hackyourfuturebehomework/class-5/blob/master/bios/mesut.md) |
+| [Kelemu](https://github.com/kelemu-2019/class-5/blob/master/bios/kelemu.md) |:green_heart:  |  | 💚  | [you're live](https://github.com/hackyourfuturebehomework/class-5/blob/master/bios/kelemu.md) |
 | [Rahime](https://github.com/rcmzyildiz/class-5/tree/master/bios) | :green_heart: |I have done again and sent pull request  | ⚠️  | the bio should be in markdown or it will not look pretty.  and don't forget to send your PR! |
 | [Heghine](https://github.com/HeghineB/class-5/tree/master/bios) | :green_heart: | sent  the pull request | :green_heart: | [check it out](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/ebru.md) |
-| harun | | | 💚 | |
+|[Ebru ](https://github.com/ebruispir/class-5/tree/master/bios)|:green_heart: | | 💚  | |
+|[Harun](https://github.com/prgrmfl/class-5/blob/master/bios/harun.md)| :green_heart: |  |  |  |
+
 
 ### Project Check-Off 1
 
@@ -137,10 +141,12 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Berihu](https://github.com/Berihugebre/javascript-1-cross-module) |:wavy_dash: | PR merged and fixed! thank you| :shipit: | There's a few things happening: 1, you've made this harder than it needs to be :+1:.  All it needs to do is print the whole object. 2, in your conditionals you are not making the comparison you think you are. Sending a PR with more info |
 | [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
-| [Hakan](https://github.com/hakanErgin/javascript-1-cross-module/) |  |  |  |  |
+| [Hakan](https://github.com/hakanErgin/javascript-1-cross-module) |  |  |  |  |
 | [Nelson](https://nelsonnaja.github.io/javascript-1-cross-module/week-1/index.html) |:green_heart: | Ready :sunny:  |   :warning: | can you turn on github pages so I can inspect it live? |  
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
 | [Mesut](https://github.com/Efiloglu/javascript-1-cross-module) |:+1:|  | ❔  | it looks like you haven't done anything? |
+| [Harun](https://github.com/prgrmfl/javascript-1-cross-module) |  |  |  |  |
+| [Ebru](https://github.com/ebruispir/javascript-1-cross-module/tree/master/week-1) | :wavy_dash: |  |  |
 
 
 [TOP](#javascript-1)
