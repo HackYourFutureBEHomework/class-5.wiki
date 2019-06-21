@@ -138,7 +138,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | [Berihu](https://github.com/Berihugebre/javascript-1-cross-module) |:wavy_dash: | PR merged and fixed! thank you| :shipit: | There's a few things happening: 1, you've made this harder than it needs to be :+1:.  All it needs to do is print the whole object. 2, in your conditionals you are not making the comparison you think you are. Sending a PR with more info |
 | [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Hakan](https://github.com/hakanErgin/javascript-1-cross-module/) |  |  |  |  |
-| [Nelson](https://github.com/NelsonNaja/javascript-1-cross-module) |:green_heart: | The files in folder week 1  |   :warning: | can you turn on github pages so I can inspect it live? |  
+| [Nelson](https://nelsonnaja.github.io/javascript-1-cross-module/week-1/team.html) |:green_heart: | Ready :simple_smile:  |   :warning: | can you turn on github pages so I can inspect it live? |  
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
 | [Mesut](https://github.com/Efiloglu/javascript-1-cross-module) |:+1:|  | ❔  | it looks like you haven't done anything? |
 
