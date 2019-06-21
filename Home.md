@@ -145,7 +145,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
 | [Mesut](https://github.com/Efiloglu/javascript-1-cross-module) |:+1:|  | ❔  | it looks like you haven't done anything? |
 | [Harun](https://github.com/prgrmfl/javascript-1-cross-module) |  |  |  |  |
-| [Ebru](https://github.com/ebruispir/javascript-1-cross-module/tree/master/week-1) |  |  |  |
+| [Ebru](https://github.com/ebruispir/javascript-1-cross-module/tree/master/week-1) | :wavy_dash: |  |  |
 
 
 [TOP](#javascript-1)
