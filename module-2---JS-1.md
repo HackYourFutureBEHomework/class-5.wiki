@@ -123,7 +123,7 @@ Let us know in your comment how it's going with the [LearnGitBranching exercises
 | [Nelson](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/nelson.md) | :green_heart:  | I sent a PullRequest <br> with my Bio| :green_heart: | Merged! [check it out](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/nelson.md) |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
 | [Mesut](https://github.com/Efiloglu/class-5/blob/master/bios/mesut.md) |:+1:| sent a pull request | :green_heart: | [all set!](https://github.com/hackyourfuturebehomework/class-5/blob/master/bios/mesut.md) |
-| [Rahime](https://github.com/rcmzyildiz/class-5/tree/master/bios) | :green_heart: |  | ⚠️  | the bio should be in markdown or it will not look pretty.  and don't forget to send your PR! |
+| [Rahime](https://github.com/rcmzyildiz/class-5/tree/master/bios) | :green_heart: |I have done again and sent pull request  | ⚠️  | the bio should be in markdown or it will not look pretty.  and don't forget to send your PR! |
 | [Heghine](https://github.com/HeghineB/class-5/tree/master/bios) | :green_heart: | sent  the pull request | :green_heart: | [check it out](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/ebru.md) |
 | harun | | | 💚 | |
 
