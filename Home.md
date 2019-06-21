@@ -120,7 +120,7 @@ Let us know in your comment how it's going with the [LearnGitBranching exercises
 | [Berihu](https://github.com/Berihugebre/first-github-homework) | 💚  |  | 💚  | [all done!](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/Berihu.md) |
 | [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Hakan](https://github.com/hakanErgin/class-5/tree/master/bios) | :green_heart: | sent pull request | :green_heart: | [you're in](https://github.com/hackyourfuturebehomework/class-5/tree/master/bios) |
-| [Nelson](https://github.com/NelsonNaja/firt-Github-HomeWork_1) | :green_heart:  |I finished the homework <br> but I need to read more about Git. | :green_heart:  | Merged! [check it out](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/nelson.md) |
+| [Nelson](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/nelson.md) | :green_heart:  |I finished the homework <br> but I need to read more about Git. | :green_heart:  | Merged! [check it out](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/nelson.md) |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
 | [Mesut](https://github.com/Efiloglu/class-5/blob/master/bios/mesut.md) |:+1:| sent a pull request | :green_heart: | [all set!](https://github.com/hackyourfuturebehomework/class-5/blob/master/bios/mesut.md) |
 | [Kelemu](https://github.com/kelemu-2019/class-5/blob/master/bios/kelemu.md) |:green_heart:  |  | 💚  | [you're live](https://github.com/hackyourfuturebehomework/class-5/blob/master/bios/kelemu.md) |
