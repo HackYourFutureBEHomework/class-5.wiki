@@ -93,7 +93,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Saliha](https://github.com/saliha54/javascript-1-homework/tree/master/week-1) | :green_heart:  |  | 💚   | PR sent with a comment for "variable errors".  All is good  |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
 | [Rahime](https://github.com/rcmzyldz/javascript-1-homework/tree/master/week-1) | :wavy_dash: |  |  |  |
-| [Harun](https://github.com/prgrmfl/javascript-1-homework) | :green_heart:  |   |  💚  | i sent a comment or two for you in the PR.  good to go!  |
+| [Harun](https://github.com/prgrmfl/javascript-1-homework) | :green_heart:  |  PR merged successfully, thank you much!  |  💚  | i sent a comment or two for you in the PR.  good to go!  |
 | [Hakan](https://github.com/hakanErgin/javascript-1-homework/) | :green_heart: |ok, updated!| 🍏   |   |
 | [melrose](https://github.com/bockarie/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-1) | :green_heart:  |I corrected it  | :green_heart:  | 🐢  |
