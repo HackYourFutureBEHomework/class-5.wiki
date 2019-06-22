@@ -94,7 +94,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
 | [Rahime](https://github.com/rcmzyldz/javascript-1-homework/tree/master/week-1) | :wavy_dash: |  |  |  |
 | [Harun](https://github.com/prgrmfl/javascript-1-homework) | 〰️  |  |  |  |
-| [Hakan](https://github.com/hakanErgin/javascript-1-homework/) | :green_heart: |  | :warning:  | for the single and double line multiple assignments, the goal is to solve the same problem two different ways  |
+| [Hakan](https://github.com/hakanErgin/javascript-1-homework/) | :green_heart: |ok, updated!| :warning:  | for the single and double line multiple assignments, the goal is to solve the same problem two different ways  |
 | [melrose](https://github.com/bockarie/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-1) | :green_heart:  |I corrected it  | :green_heart:  | 🐢  |
 | [kelemu](https://github.com/kelemu-2019/javascript-1-homework/tree/master/week-1) |:wavy_dash:  |  |  |  |
