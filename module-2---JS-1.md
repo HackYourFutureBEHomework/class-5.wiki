@@ -111,7 +111,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 
 Add a row into this table with your bio in your fork of [the class-5 repo](https://github.com/HackYourFutureBEHomework/class-5/tree/master/bios).  Let us know on slack or with a mention when you've updated your line and need us to take a look.
 
-Let us know in your comment how it's going with the [LearnGitBranching exercises](https://learngitbranching.js.org).  There's nothing to turn in, it's only important that you understand the exercises
+Let us know in your comment on how it's going with the [LearnGitBranching exercises](https://learngitbranching.js.org).  There's nothing to turn in, it's only important that you understand the exercises
 .  
 
 |  | your Emoji | your comments | coach emoji | coach comments |
@@ -139,7 +139,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | --- | --- | --- | --- | --- |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
-| [Berihu](https://github.com/Berihugebre/javascript-1-cross-module) |:green_heart: | Ready to be checked| :warning: | I've sent another PR with some feedback on the team page functions.  |
+| [Berihu](https://github.com/Berihugebre/javascript-1-cross-module) |:green_heart: | Updated!| :warning: | I've sent another PR with some feedback on the team page functions.  |
 | [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Hakan](https://github.com/hakanErgin/javascript-1-cross-module) |  |  |  |  |
 | [Nelson](https://nelsonnaja.github.io/javascript-1-cross-module/week-1/index.html) |:green_heart: | Ready :sunny:  |   :green_heart: | all pages go! [live on gh-pages](https://nelsonnaja.github.io/javascript-1-cross-module/week-1/index.html) for anyone who wants to study it |  
