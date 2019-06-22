@@ -139,7 +139,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | --- | --- | --- | --- | --- |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
-| [Berihu](https://github.com/Berihugebre/javascript-1-cross-module) |:green_heart: | Ready to be checked| :warning: | I've sent another PR with some feedback on the team page functions.  Great job on the ```console.log```'s directly in the cal ```onclicks``` |
+| [Berihu](https://github.com/Berihugebre/javascript-1-cross-module) |:green_heart: | Ready to be checked| :warning: | I've sent another PR with some feedback on the team page functions.  |
 | [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Hakan](https://github.com/hakanErgin/javascript-1-cross-module) |  |  |  |  |
 | [Nelson](https://nelsonnaja.github.io/javascript-1-cross-module/week-1/index.html) |:green_heart: | Ready :sunny:  |   :green_heart: | all pages go! [live on gh-pages](https://nelsonnaja.github.io/javascript-1-cross-module/week-1/index.html) for anyone who wants to study it |  
