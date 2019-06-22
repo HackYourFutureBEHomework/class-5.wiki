@@ -144,7 +144,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | [Hakan](https://github.com/hakanErgin/javascript-1-cross-module) |  |  |  |  |
 | [Nelson](https://nelsonnaja.github.io/javascript-1-cross-module/week-1/index.html) |:green_heart: | Ready :sunny:  |   :green_heart: | all pages go! [live on gh-pages](https://nelsonnaja.github.io/javascript-1-cross-module/week-1/index.html) for anyone who wants to study it |  
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
-| [Mesut](https://github.com/Efiloglu/javascript-1-cross-module) |:+1:|  | ❔  | it looks like you haven't done anything? |
+| [Mesut](https://github.com/Efiloglu/javascript-1-cross-module/tree/master/week-1) |:+1:|  | ❔  | it looks like you haven't done anything? |
 | [Harun](https://github.com/prgrmfl/javascript-1-cross-module) |  |  |  |  |
 | [Ebru](https://github.com/ebruispir/javascript-1-cross-module/tree/master/week-1) | :wavy_dash: |  |  |
 
