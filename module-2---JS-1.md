@@ -38,8 +38,7 @@ melrose
 ## shared notes
 
 
-> put links to helpful resources & examples, problems you've encountered, answers to each others questions, anything you'll find helpful!
-
+> The difference between arguments and parameters in JavaScript
 
 [TOP](#javascript-1)
 
