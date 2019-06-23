@@ -116,7 +116,7 @@ Let us know in your comment on how it's going with the [LearnGitBranching exerci
 
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
-| [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
+| [Ramzi](https://github.com/ramzisalem/javascript-1-homework) | :green_heart: | It's done 👍  |  |  |
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)| :green_heart: |  | 💚   |   |
 | [Berihu](https://github.com/Berihugebre/first-github-homework) | 💚  |  | 💚  | [all done!](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/Berihu.md) |
 | [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
