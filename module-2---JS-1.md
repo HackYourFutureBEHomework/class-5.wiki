@@ -23,6 +23,7 @@ melrose
     * [git & github homework 1](#git-and-github-homework-1)
     * [project check-off 1](#project-check-off-1)
 * [week 2](#week-2)
+    * [week 1 review](#week-1-review)
     * [javascript homework 2](#javascript-homework-2)
     * [git & github homework 2](#git-and-github-homework-2)
     * [project check-off 2](#project-check-off-2)
@@ -155,6 +156,9 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 
 ## Week 2
 
+### week 1 review
+
+* [objects example](http://www.pythontutor.com/live.html#code=//%20object%20literal%0Avar%20chair%20%3D%20%7B%0A%20%20%20%20t%3A%20%22rer%22,%0A%20%20%20%20r%3A%20%222%22,%0A%20%20%7D%3B%0Avar%20r%20%3D%20%222%22%3B%0A%0A%20%20%0Achair.t%20%3D%20%225%22%3B%0Aconsole.log%28chair%5B%22r%22%5D%29%0Achair.e%20%3D%203%3B%0A//%20objects%3A%20key%20%26%20value%0A%0A//%20permanent%20pairing%20%28indexing%29%0Achair%20%3D%20%7B%0A%20%20%20%20r%3A%20%222%22,%0A%20%20%20%20t%3A%20%22rer%22,%0A%20%20%7D%3B%0Achair.e%20%3D%203%3B%0Aconsole.log%28chair%5B%22r%22%5D%29%0A%0A//%20compare%20to%20an%20array%20%28key%20difference%29%0Avar%20table%20%3D%20%5B3,%20%22e%22%5D%3B%0Aconsole.log%28table%5B0%5D%29%0A//%20relative%20indexing%0Atable%20%3D%20%5B%22e%22,%203%5D%3B%0Aconsole.log%28table%5B0%5D%29%0A%0A%0A&cumulative=false&curInstr=12&heapPrimitives=nevernest&mode=display&origin=opt-live.js&py=js&rawInputLstJSON=%5B%5D&textReferences=false)
 
 ### JavaScript Homework 2
 
