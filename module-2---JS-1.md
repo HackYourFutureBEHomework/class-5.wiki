@@ -39,6 +39,8 @@ melrose
 
 
 > The difference between arguments and parameters in JavaScript
+https://www.quora.com/What-is-the-difference-between-arguments-and-parameters-in-JavaScript
+
 
 [TOP](#javascript-1)
 
