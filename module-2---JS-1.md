@@ -137,7 +137,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
-| [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
+| [Ramzi](https://github.com/ramzisalem/javascript-1-homework) | :green_heart: | Check it please!  |  |  |
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Berihu](https://github.com/Berihugebre/javascript-1-cross-module) |:green_heart: | Updated!| :green_heart: |   |
 | [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
