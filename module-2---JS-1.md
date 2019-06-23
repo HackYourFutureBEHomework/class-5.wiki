@@ -116,7 +116,7 @@ Let us know in your comment on how it's going with the [LearnGitBranching exerci
 
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
-| [Ramzi](https://github.com/ramzisalem/javascript-1-homework) | :green_heart: | It's done 👍  |  |  |
+| [Ramzi](https://github.com/ramzisalem/javascript-1-homework) | :green_heart: | It's done 👍  | :warning:  | i don't see a pull request, did you send one?  |
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)| :green_heart: |  | 💚   |   |
 | [Berihu](https://github.com/Berihugebre/first-github-homework) | 💚  |  | 💚  | [all done!](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/Berihu.md) |
 | [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
@@ -137,7 +137,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
-| [Ramzi](https://github.com/ramzisalem/javascript-1-homework) | :green_heart: | Check it please!  |  |  |
+| [Ramzi](https://github.com/ramzisalem/javascript-1-homework) | :green_heart: | Check it please!  | :warning:  | can you fix the link? this one opens to your homework |
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Berihu](https://github.com/Berihugebre/javascript-1-cross-module) |:green_heart: | Updated!| :green_heart: |   |
 | [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
