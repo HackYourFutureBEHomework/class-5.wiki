@@ -90,7 +90,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
-| [Jamal](https://github.com/jamalayubi/javascript-1-homework) | :wavy_dash: | Start reading about JS | 💚 |
+| [Jamal](https://github.com/jamalayubi/javascript-1-homework) | :green_heart: | Done | 💚 |
 | [Berihu](https://github.com/berihugebre/javascript-1-homework/tree/master/week-1) | :green_heart: | PR merged. Thank you  | :green_heart:  | all good!  I left two little comment for you in the PR  |
 | [Saliha](https://github.com/saliha54/javascript-1-homework/tree/master/week-1) | :green_heart:  |  | 💚   | PR sent with a comment for "variable errors".  All is good  |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) | :green_heart: | It's done | :warning: | PR sent.  not as done as you think?  |
@@ -124,7 +124,7 @@ Let us know in your comment on how it's going with the [LearnGitBranching exerci
 | [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Hakan](https://github.com/hakanErgin/class-5/blob/master/bios/hakan.md) | :green_heart: | sent pull request | :green_heart: | [you're in](https://github.com/hackyourfuturebehomework/class-5/tree/master/bios) |
 | [Nelson](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/nelson.md) | :green_heart:  |I finished the homework <br> but I need to read more about Git. | :green_heart:  | Merged! [check it out](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/nelson.md) |
-| [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
+| [Jamal](https://github.com/jamalayubi/javascript-1-homework) | :green_heart: |  Done |  |  |
 | [Mesut](https://github.com/Efiloglu/class-5/blob/master/bios/mesut.md) |:green_heart:| sent a pull request | :green_heart: | [all set!](https://github.com/hackyourfuturebehomework/class-5/blob/master/bios/mesut.md) |
 | [Kelemu](https://github.com/kelemu-2019/class-5/blob/master/bios/kelemu.md) |:green_heart:  |  | 💚  | [you're live](https://github.com/hackyourfuturebehomework/class-5/blob/master/bios/kelemu.md) |
 | [Rahime](https://github.com/rcmzyildiz/class-5/tree/master/bios) | :green_heart: |I have done again and sent pull request  | 💚   | your daughter looks too happy about the weather |
