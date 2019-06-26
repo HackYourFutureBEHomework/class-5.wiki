@@ -178,7 +178,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Berihu](https://github.com/Berihugebre/javascript-1-homework/tree/master/week-2) |  |  |  |  |
 | [Harun](https://github.com/prgrmfl/javascript-1-homework/tree/master/week-2) | :wavy_dash:  |  |  |  |
 | [Hakan](https://github.com/hakanErgin/javascript-1-homework/tree/master/week-2) | :wavy_dash:  |  |  |  |
-
+| [Ebru](https://github.com/ebruispir/javascript-1-homework/tree/master/week-2) | :wavy_dash:| | | |
 ### Share a Helpful Link
 
 Share a resource you found helpful up in the [shared notes](#shared-notes)
