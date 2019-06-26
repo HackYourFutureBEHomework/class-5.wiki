@@ -172,9 +172,9 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 |  | | | | |
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-2) |:wavy_dash:|  |  |  |
-| [Jamal](https://github.com/jamalayubi/javascript-1-homework) |:wavy_dash: |  |  |  |
+| [Jamal](https://github.com/jamalayubi/javascript-1-homework) |:wavy_dash: |  | ⚠️ | you're still working from an old assignment |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) | :wavy_dash: |  |  |  |
-| [Mesut](https://github.com/Efiloglu/javascript-1-homework) |  |  |  |  |
+| [Mesut](https://github.com/Efiloglu/javascript-1-homework) |  |  | ⚠️ | you're still working from an old assignment  |
 | [Berihu](https://github.com/Berihugebre/javascript-1-homework/tree/master/week-2) | :wavy_dash: |  |  |  |
 | [Harun](https://github.com/prgrmfl/javascript-1-homework/tree/master/week-2) | :wavy_dash:  |  |  |  |
 | [Hakan](https://github.com/hakanErgin/javascript-1-homework/tree/master/week-2) | :wavy_dash:  |  |  |  |
