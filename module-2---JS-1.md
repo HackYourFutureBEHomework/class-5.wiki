@@ -25,7 +25,7 @@ melrose
 * [week 2](#week-2)
     * [week 1 review](#week-1-review)
     * [javascript homework 2](#javascript-homework-2)
-    * [git & github homework 2](#git-and-github-homework-2)
+    * [share a helpful link](#share-a-helpful-link)
     * [project check-off 2](#project-check-off-2)
 * [week 3](#week-3)
     * [javascript homework 3](#javascript-homework-3)
@@ -179,6 +179,13 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Harun](https://github.com/prgrmfl/javascript-1-homework/tree/master/week-2) | :wavy_dash:  |  |  |  |
 | [Hakan](https://github.com/hakanErgin/javascript-1-homework/tree/master/week-2) | :wavy_dash:  |  |  |  |
 
+### Share a Helpful Link
+
+Share a resource you found helpful up in the [shared notes](#shared-notes)
+
+|  | your Emoji | your comments | coach emoji | coach comments |
+| --- | --- | --- | --- | --- |
+|  | | | | |
 
 
 ### Project Check-Off 2
