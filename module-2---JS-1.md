@@ -179,6 +179,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Harun](https://github.com/prgrmfl/javascript-1-homework/tree/master/week-2) | :wavy_dash:  |  |  |  |
 | [Hakan](https://github.com/hakanErgin/javascript-1-homework/tree/master/week-2) | :wavy_dash:  |  |  |  |
 | [Ebru](https://github.com/ebruispir/javascript-1-homework/tree/master/week-2) | :wavy_dash:| | ⚠️ | you're still working from an old assignment, i've just sent a pull request |
+| [Saliha](https://github.com/saliha54/javascript-1-homework) | :wavy_dash: |  |  |  |
 ### Share a Helpful Link
 
 Share a resource you found helpful up in the [shared notes](#shared-notes)
@@ -203,6 +204,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | [Mesut](https://github.com/Efiloglu/javascript-1-homework) |  |  |  |  |
 |[Berihu](https://github.com/Berihugebre/javascript-1-cross-module/tree/master/week-2)| | | | |
 | [Harun](https://github.com/prgrmfl/javascript-1-cross-module/tree/master/week-2)| | | | |
+| [Saliha](https://github.com/saliha54/javascript-1-cross-module/tree/master/week-2)| | | | |
 
 
 
