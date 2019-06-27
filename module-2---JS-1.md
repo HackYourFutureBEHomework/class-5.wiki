@@ -150,7 +150,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | [Harun](https://github.com/prgrmfl/javascript-1-cross-module/tree/master/week-1) | :green_heart:  | I have moved the files to the javascript-1-cross-module repo, and updated the link. | :green_heart: | Good to go |
 | [Ebru](https://github.com/ebruispir/javascript-1-cross-module/tree/master/week-1) | :green_heart:  |  | :green_heart:  | |
 | [Saliha](https://github.com/saliha54/javascript-1-cross-module) | :green_heart:  |  | :warning:  | everything there is perfect. You've just missed the "print_vals" function on the calc page (3rd story) |
-
+| [melrose](https://github.com/bockarie/java-var) | :green_heart:  |  |   |  |
 [TOP](#javascript-1)
 
 ---
