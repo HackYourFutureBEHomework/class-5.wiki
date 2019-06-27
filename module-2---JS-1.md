@@ -172,13 +172,13 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 |  | | | | |
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-2) |:wavy_dash:|  |  |  |
-| [Jamal](https://github.com/jamalayubi/javascript-1-homework) |:wavy_dash: |  | ⚠️ | you're still working from an old assignment |
+| [Jamal](https://github.com/jamalayubi/javascript-1-homework) |:wavy_dash: |  | :shipit: | moving this to slack |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) | :wavy_dash: |  |  |  |
-| [Mesut](https://github.com/Efiloglu/javascript-1-homework) |  |  | ⚠️ | you're still working from an old assignment  |
+| [Mesut](https://github.com/Efiloglu/javascript-1-homework) |  |  | :+1: | you're on the right assignments |
 | [Berihu](https://github.com/Berihugebre/javascript-1-homework/tree/master/week-2) | :wavy_dash: |  |  |  |
 | [Harun](https://github.com/prgrmfl/javascript-1-homework/tree/master/week-2) | :wavy_dash:  |  |  |  |
 | [Hakan](https://github.com/hakanErgin/javascript-1-homework/tree/master/week-2) | :wavy_dash:  |  |  |  |
-| [Ebru](https://github.com/ebruispir/javascript-1-homework/tree/master/week-2) | :wavy_dash:| | ⚠️ | you're still working from an old assignment, i've just sent a pull request |
+| [Ebru](https://github.com/ebruispir/javascript-1-homework/tree/master/week-2) | :wavy_dash:|  | :+1: | you're on the right assignments |
 | [Saliha](https://github.com/saliha54/javascript-1-homework) | :wavy_dash: |  |  |  |
 ### Share a Helpful Link
 
