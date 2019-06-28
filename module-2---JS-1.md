@@ -180,8 +180,10 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Hakan](https://github.com/hakanErgin/javascript-1-homework/tree/master/week-2) | :wavy_dash:  |  |  |  |
 | [Ebru](https://github.com/ebruispir/javascript-1-homework/tree/master/week-2) | :wavy_dash:|  | :+1: | you're on the right assignments |
 | [Saliha](https://github.com/saliha54/javascript-1-homework) | :wavy_dash: |  |  |  |
-### Share a Helpful Link
 | [Rahime](https://github.com/rcmzyldz/javascript-1-homework/tree/master/week-2) | :wavy_dash:  |  |  |  |
+
+### Share a Helpful Link
+
 Share a resource you found helpful up in the [shared notes](#shared-notes)
 
 |  | your Emoji | your comments | coach emoji | coach comments |
