@@ -175,7 +175,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | Star Student | :question: | I'm having trouble with ```const``` vs. ```var``` | :shipit: | check out [this video](https://tylermcginnis.com/var-let-const/) |
 |  | | | | |
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-2)| :wavy_dash: |  |  |  |
-| [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-2) |:green_heart: |  |  |  |
+| [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-2) |:green_heart: |  | :green_heart: :shipit:  | check your PR about the reference-type-exercises  |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |:wavy_dash: |  | :shipit: | moving this to slack |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) | :wavy_dash: |  |  |  |
 | [Mesut](https://github.com/Efiloglu/javascript-1-homework) |  |  | :+1: | you're on the right assignments |
@@ -204,7 +204,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | Star Student | :question: | how are ```onclick``` and ```id``` different? | :shipit: | [onclick](https://www.w3schools.com/tags/ev_onclick.asp) makes an element do something, the ```id``` is just for finding the element later  |
 |  | | | | |
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
-| [Nelson](https://github.com/NelsonNaja/javascript-1-cross-module/tree/master/week-2) |:green_heart: | [Link to the Project](https://nelsonnaja.github.io/javascript-1-cross-module/week-2/index.html) |  |  |
+| [Nelson](https://github.com/NelsonNaja/javascript-1-cross-module/tree/master/week-2) |:green_heart: | [Link to the Project](https://nelsonnaja.github.io/javascript-1-cross-module/week-2/index.html) | :green_heart:  | little comment on the calc  |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
 | [Mesut](https://github.com/Efiloglu/javascript-1-homework) |  |  |  |  |
