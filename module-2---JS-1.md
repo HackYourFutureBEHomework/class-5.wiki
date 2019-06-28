@@ -103,7 +103,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Ebru](https://github.com/ebruispir/javascript-1-homework/tree/master/week-1) | 💚  |  | 💚   |  |
 | [Mesut](https://github.com/Efiloglu/javascript-1-homework/tree/master/week-1) |  |  |  |  |
 | [Heghine](https://github.com/Heghine/javascript-1-homework/tree/master/week-1) |  |  |  |  |
-| [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)| :white_check_mark |  |  |  |
+| [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)| :green_heart: |  |  |  |
 | [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 
 
