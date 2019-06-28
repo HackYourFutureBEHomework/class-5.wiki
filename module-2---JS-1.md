@@ -192,7 +192,7 @@ Share a resource you found helpful up in the [shared notes](#shared-notes)
 
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
-| Nelson | |I used this in the project part [template-literals](https://css-tricks.com/template-literals/) | | |
+| Nelson | |I used this in the project [template-literals](https://css-tricks.com/template-literals/) | | |
 
 
 ### Project Check-Off 2
