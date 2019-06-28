@@ -210,7 +210,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | [Mesut](https://github.com/Efiloglu/javascript-1-homework) |  |  |  |  |
 | [Berihu](https://github.com/Berihugebre/javascript-1-cross-module/tree/master/week-2)| :wavy_dash:| | | |
 | [Harun](https://github.com/prgrmfl/javascript-1-cross-module/tree/master/week-2)| | | | |
-| [Saliha](https://github.com/saliha54/javascript-1-cross-module/tree/master/week-2)|:wavy_dash:| | | |
+| [Saliha](https://github.com/saliha54/javascript-1-cross-module/tree/master/week-2)|:green_heart:| [Link](https://github.com/saliha54/javascript-1-cross-module.git)| | |
 | [Rahime](https://github.com/rcmzyldz/javascript-1-cross-module/tree/master/week-2)| | | | |
 
 
