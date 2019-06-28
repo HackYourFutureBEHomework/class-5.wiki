@@ -174,7 +174,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | --- | --- | --- | --- | --- |
 | Star Student | :question: | I'm having trouble with ```const``` vs. ```var``` | :shipit: | check out [this video](https://tylermcginnis.com/var-let-const/) |
 |  | | | | |
-| [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
+| [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-2)| :wavy_dash: |  |  |  |
 | [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-2) |:wavy_dash:|  |  |  |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |:wavy_dash: |  | :shipit: | moving this to slack |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) | :wavy_dash: |  |  |  |
