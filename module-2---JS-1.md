@@ -211,7 +211,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 |[Berihu](https://github.com/Berihugebre/javascript-1-cross-module/tree/master/week-2)| | | | |
 | [Harun](https://github.com/prgrmfl/javascript-1-cross-module/tree/master/week-2)| | | | |
 | [Saliha](https://github.com/saliha54/javascript-1-cross-module/tree/master/week-2)| | | | |
-
+| [Rahime](https://github.com/rcmzyldz/javascript-1-cross-module/tree/master/week-2)| | | | |
 
 
 [TOP](#javascript-1)
