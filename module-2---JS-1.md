@@ -140,7 +140,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) | :green_heart: | Check it please!  | :warning:  | can you fix the link? this one opens to your homework |
-| [Fatma](https://github.com/fgsumer/javascript-1-cross-module/tree/master/week-1)| :wavy_dash: |  |  |  |
+| [Fatma](https://github.com/fgsumer/javascript-1-cross-module/tree/master/week-1)| :green_heart: |  |  |  |
 | [Berihu](https://github.com/Berihugebre/javascript-1-cross-module) |:green_heart: | Updated!| :green_heart: |   |
 | [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Hakan](https://github.com/hakanErgin/javascript-1-cross-module/tree/master/week-1) |  :green_heart: |  | :warning: | very well done ... but it doesn't match the specs.  you have done many stories with one function that are specified as multiple functions (calc especially), this is not incremental or story-based. take a look through some projects here with 💚   |
