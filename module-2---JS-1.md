@@ -204,11 +204,11 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | Star Student | :question: | how are ```onclick``` and ```id``` different? | :shipit: | [onclick](https://www.w3schools.com/tags/ev_onclick.asp) makes an element do something, the ```id``` is just for finding the element later  |
 |  | | | | |
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
-| [Nelson](https://github.com/NelsonNaja/javascript-1-cross-module/tree/master/week-2) |:green_heart: | [Link to the Project](https://nelsonnaja.github.io/javascript-1-cross-module/week-2/index.html) | :green_heart:  | little comment on the calc  |
+| [Nelson](https://github.com/NelsonNaja/javascript-1-cross-module/tree/master/week-2) |:green_heart: | [Link to the Project](https://nelsonnaja.github.io/javascript-1-cross-module/week-2/index.html) | :green_heart:  | little comment on the calc. Take a look at Berihu & Saliha's calc, you'll see how to use [functions as arguments](https://github.com/janke-learning/function-exercises/blob/master/functions-as-arguments.md)  |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
 | [Mesut](https://github.com/Efiloglu/javascript-1-homework) |  |  |  |  |
-| [Berihu](https://github.com/Berihugebre/javascript-1-cross-module/tree/master/week-2)| :green_heart: | | | |
+| [Berihu](https://github.com/Berihugebre/javascript-1-cross-module/tree/master/week-2)| :green_heart: | | 💚  | [home page function](https://github.com/Berihugebre/javascript-1-cross-module/blob/master/week-2/data-%26-functions.js), you use "project" from global scope. otherwise all good |
 | [Harun](https://github.com/prgrmfl/javascript-1-cross-module/tree/master/week-2)| | | | |
 | [Saliha](https://github.com/saliha54/javascript-1-cross-module/tree/master/week-2)|:green_heart:| [Link](https://saliha54.github.io/javascript-1-cross-module/week-2/index.html)| | |
 | [Rahime](https://github.com/rcmzyldz/javascript-1-cross-module/tree/master/week-2)| | | | |
