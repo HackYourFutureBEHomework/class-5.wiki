@@ -186,6 +186,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Ebru](https://github.com/ebruispir/javascript-1-homework/tree/master/week-2) | :wavy_dash:|  | :+1: | you're on the right assignments |
 | [Saliha](https://github.com/saliha54/javascript-1-homework) | :wavy_dash: |  |  |  |
 | [Rahime](https://github.com/rcmzyldz/javascript-1-homework/tree/master/week-2) | :wavy_dash:  |  |  |  |
+| [Kelemu] | :wavy_dash:  |  |  |  |
 
 ### Share a Helpful Link
 
