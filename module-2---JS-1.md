@@ -212,7 +212,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | [Harun](https://github.com/prgrmfl/javascript-1-cross-module/tree/master/week-2)| | | | |
 | [Saliha](https://github.com/saliha54/javascript-1-cross-module/tree/master/week-2)|:green_heart:| [Link](https://saliha54.github.io/javascript-1-cross-module/week-2/index.html)| :green_heart: | |
 | [Rahime](https://github.com/rcmzyldz/javascript-1-cross-module/tree/master/week-2)| | | | |
-
+| [Ebru] |(https://github.com/ebruispir/javascript-1-cross-module/tree/master/week-2)|:green_heart:| | |
 
 [TOP](#javascript-1)
 
