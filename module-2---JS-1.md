@@ -132,6 +132,7 @@ Let us know in your comment on how it's going with the [LearnGitBranching exerci
 |[Ebru ](https://github.com/ebruispir/class-5/tree/master/bios)|:green_heart: | | 💚  | |
 |[Harun](https://github.com/prgrmfl/class-5/blob/master/bios/harun.md)| :green_heart: |  | 💚   |  |
 | Saliha |:green_heart: | | 💚 | [right here](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/saliha.md) |
+| melrose |:green_heart: | | 💚 | [it's a flower](https://github.com/HackYourFutureBEHomework/class-5/issues/30) |
 
 ### Project Check-Off 1
 
