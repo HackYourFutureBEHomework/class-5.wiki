@@ -97,7 +97,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Rahime](https://github.com/rcmzyldz/javascript-1-homework/tree/master/week-1) | :wavy_dash: |  |  |  |
 | [Harun](https://github.com/prgrmfl/javascript-1-homework) | :green_heart:  |  PR merged successfully, thank you much!  |  💚  | i sent a comment or two for you in the PR.  good to go!  |
 | [Hakan](https://github.com/hakanErgin/javascript-1-homework/) | :green_heart: |ok, updated!| 🍏   |   |
-| [melrose](https://github.com/bockarie/javascript-1-homework/tree/master/week-1) |  |  |  |  |
+| [melrose](https://github.com/bockarie/javascript-1-homework/tree/master/week-1) |  :green_heart: |  |  |  |
 | [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-1) | :green_heart:  |I corrected it  | :green_heart:  | 🐢  |
 | [kelemu](https://github.com/kelemu-2019/javascript-1-homework/tree/master/week-1) |:green_heart:  | I completed all the mandatory parts |  |  |
 | [Ebru](https://github.com/ebruispir/javascript-1-homework/tree/master/week-1) | 💚  |  | 💚   |  |
