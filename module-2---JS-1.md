@@ -232,7 +232,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | Star Student | :question: | I'm having trouble with ```const``` vs. ```var``` | :shipit: | check out [this video](https://tylermcginnis.com/var-let-const/) |
 |  | | | | |
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
-| [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-3) |  |  |  |  |
+| [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-3) | :wavy_dash: |  |  |  |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
 | [Mesut](https://github.com/Efiloglu/javascript-1-homework) |  |  |  |  |
