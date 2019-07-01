@@ -30,7 +30,6 @@ melrose
 * [week 3](#week-3)
     * [week 2 review](#week-2-review)
     * [javascript homework 3](#javascript-homework-3)
-    * [git & github homework 3](#git-and-github-homework-3)
     * [project check-off 3](#project-check-off-3)
 
 ---
