@@ -28,6 +28,7 @@ melrose
     * [share a helpful link](#share-a-helpful-link)
     * [project check-off 2](#project-check-off-2)
 * [week 3](#week-3)
+    * [week 2 review](#week-2-review)
     * [javascript homework 3](#javascript-homework-3)
     * [git & github homework 3](#git-and-github-homework-3)
     * [project check-off 3](#project-check-off-3)
@@ -222,6 +223,16 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 
 ## Week 3
 
+
+### Week 2 Review
+
+* [template literals vs. ""+""](https://stackoverflow.com/questions/27565056/es6-template-literals-vs-concatenated-strings)
+* [var vs. let](https://github.com/janke-learning/variables-and-hoisting) - using ```var``` can cause your program to _fail silently_ when you use a variable before it is declared
+* [hasOwnProperty solution from FCC data structures](http://pythontutor.com/live.html#code=let%20users%20%3D%20%7B%0A%20%20Alan%3A%20%7B%0A%20%20%20%20age%3A%2027,%0A%20%20%20%20online%3A%20true%0A%20%20%7D,%0A%20%20Jeff%3A%20%7B%0A%20%20%20%20age%3A%2032,%0A%20%20%20%20online%3A%20true%0A%20%20%7D,%0A%20%20Sarah%3A%20%7B%0A%20%20%20%20age%3A%2048,%0A%20%20%20%20online%3A%20true%0A%20%20%7D,%0A%20%20Ryan%3A%20%7B%0A%20%20%20%20age%3A%2019,%0A%20%20%20%20online%3A%20true%0A%20%20%7D%0A%7D%3B%0A%0Afunction%20isEveryoneHere%28obj%29%20%7B%0A%20%20const%20arr%20%3D%20%5B%5D%3B%0A%20%20const%20names%20%3D%20%5B'Alan',%20'Kamil',%20'Jeff',%20'Sarah',%20'Ryan'%5D%3B%0A%20%20for%20%28let%20item%20of%20names%29%20%7B%0A%20%20%20%20arr.push%28obj.hasOwnProperty%28item%29%29%0A%20%20%7D%0A%20%20return%20arr%3B%0A%7D%0A%0Aconsole.log%28isEveryoneHere%28users%29%29%3B%20//true&cumulative=false&curInstr=20&heapPrimitives=nevernest&mode=display&origin=opt-live.js&py=js&rawInputLstJSON=%5B%5D&textReferences=false) 
+* nested loops
+    * [stackoverflow](https://stackoverflow.com/questions/36413159/understanding-nested-for-loops-in-javascript)
+    * [exlskills](https://exlskills.com/learn-en/courses/javascript-fundamentals-basics_javascript/loops-AXTrhsNFlqOT/other-loops-TGMULWNaNwKK/nested-loops-KmSLuCTELJOD)    (thank you Heghine!)
+    * [a (hopefully!) helpful pytut](http://www.pythontutor.com/live.html#code=const%20nested%20%3D%20%5B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%5B1,%202%5D,%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%5B3,%204%5D,%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%5B5,%206%5D%0A%20%20%20%20%20%20%20%20%20%20%20%20%5D%3B%0A%0Aconst%20flat%20%3D%20%5B%5D%3B%0A%0Afor%20%28var%20i%20%3D%200%3B%20i%20%3C%20nested.length%3B%20i%2B%2B%29%20%7B%0A%20%20var%20now%20%3D%20nested%5Bi%5D%3B%0A%20%20for%20%28var%20j%20%3D%200%3B%20j%20%3C%20now.length%3B%20j%2B%2B%29%20%7B%0A%20%20%20%20flat.push%28now%5Bj%5D%29%3B%0A%20%20%20%20flat.push%28nested%5Bi%5D%5Bj%5D%29%3B%0A%20%20%7D%0A%7D&cumulative=false&curInstr=0&heapPrimitives=nevernest&mode=display&origin=opt-live.js&py=js&rawInputLstJSON=%5B%5D&textReferences=false)
 
 ### JavaScript Homework 3
 
