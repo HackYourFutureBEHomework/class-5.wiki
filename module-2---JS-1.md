@@ -178,10 +178,10 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-2)| :wavy_dash: |  |  |  |
 | [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-2) |:green_heart: |  | :green_heart: :shipit:  | check your PR about the reference-type-exercises  |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |:wavy_dash: |  | :shipit: | moving this to slack |
-| [Ramzi](https://github.com/ramzisalem/javascript-1-homework) | 💚 |  |  |  |
+| [Ramzi](https://github.com/ramzisalem/javascript-1-homework) | 💚 |  | 💚  |  |
 | [Mesut](https://github.com/Efiloglu/javascript-1-homework) |  |  | :+1: | you're on the right assignments |
 | [Berihu](https://github.com/Berihugebre/javascript-1-homework/tree/master/week-2) | 💚|  ready to be review |  :green_heart: | good job spotting the unreachable routes in "tracing conditionals"  |
-| [Harun](https://github.com/prgrmfl/javascript-1-homework/tree/master/week-2) | :seedling:  :question:  |   |  |  |
+| [Harun](https://github.com/prgrmfl/javascript-1-homework/tree/master/week-2) | :seedling:  :question:  |   | 💚 :shipit:  |  |
 | [Hakan](https://github.com/hakanErgin/javascript-1-homework/tree/master/week-2) | :wavy_dash:  |  |  |  |
 | [Ebru](https://github.com/ebruispir/javascript-1-homework/tree/master/week-2) | :wavy_dash:|  | :+1: | you're on the right assignments |
 | [Saliha](https://github.com/saliha54/javascript-1-homework) | :wavy_dash: |  |  |  |
@@ -194,7 +194,7 @@ Share a resource you found helpful up in the [shared notes](#shared-notes)
 
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
-| Nelson | |I used this in the project [template-literals](https://css-tricks.com/template-literals/) | | |
+| Nelson | |I used this in the project [template-literals](https://css-tricks.com/template-literals/) | 💚 | |
 
 
 ### Project Check-Off 2
@@ -214,7 +214,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | [Harun](https://github.com/prgrmfl/javascript-1-cross-module/tree/master/week-2)| | | | |
 | [Saliha](https://github.com/saliha54/javascript-1-cross-module/tree/master/week-2)|:green_heart:| [Link](https://saliha54.github.io/javascript-1-cross-module/week-2/index.html)| :green_heart: | |
 | [Rahime](https://github.com/rcmzyldz/javascript-1-cross-module/tree/master/week-2)| | | | |
-| [Ebru](https://github.com/ebruispir/javascript-1-cross-module/tree/master/week-2) |:green_heart:| | | |
+| [Ebru](https://github.com/ebruispir/javascript-1-cross-module/tree/master/week-2) |:green_heart:| | 💚 | |
 
 [TOP](#javascript-1)
 
