@@ -211,11 +211,11 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) | :wavy_dash:  |  |  |  |
 | [Mesut](https://github.com/Efiloglu/javascript-1-homework) |  |  |  |  |
 | [Berihu](https://github.com/Berihugebre/javascript-1-cross-module/tree/master/week-2)| :green_heart: | Thanks! replaced with local scope "obj"| 💚  | [home page function](https://github.com/Berihugebre/javascript-1-cross-module/blob/master/week-2/data-%26-functions.js), you use "project" from global scope. otherwise all good |
-| [Harun](https://github.com/prgrmfl/javascript-1-cross-module/tree/master/week-2)| :green_heart: | | | |
+| [Harun](https://github.com/prgrmfl/javascript-1-cross-module/tree/master/week-2)| :green_heart: | | :green_heart: | nice and tidy! |
 | [Saliha](https://github.com/saliha54/javascript-1-cross-module/tree/master/week-2)|:green_heart:| [Link](https://saliha54.github.io/javascript-1-cross-module/week-2/index.html)| :green_heart: | |
 | [Rahime](https://github.com/rcmzyldz/javascript-1-cross-module/tree/master/week-2)| | | | |
 | [Ebru](https://github.com/ebruispir/javascript-1-cross-module/tree/master/week-2) |:green_heart:| | 💚 | |
-| [Hakan](https://github.com/hakanErgin/javascript-1-cross-module/tree/master/week-2) |:green_heart:| | | |
+| [Hakan](https://github.com/hakanErgin/javascript-1-cross-module/tree/master/week-2) |:green_heart:| | :warning: | the calc isn't quite there, you missed the ```do_math``` story.  take a look through [harun's solution](https://github.com/prgrmfl/javascript-1-cross-module/tree/master/week-2/calc) |
 
 [TOP](#javascript-1)
 
