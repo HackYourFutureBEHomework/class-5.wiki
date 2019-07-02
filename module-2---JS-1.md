@@ -248,7 +248,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
 | [Mesut](https://github.com/Efiloglu/javascript-1-homework) |  |  |  |  |
 | [Berihu](https://github.com/Berihugebre/javascript-1-homework/tree/master/week-3) |:wavy_dash:  |  |  |  |
-
+| [Ebru](https://github.com/ebruispir/javascript-1-homework/tree/master/week-3) | | | | |
 
 ### Project Check-Off 3
 
@@ -264,7 +264,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
 | [Mesut](https://github.com/Efiloglu/javascript-1-homework) |  |  |  |  |
 | [Berihu](https://github.com/Berihugebre/javascript-1-cross-module/tree/master/week-3) |  |  |  |  |
-
+| [Ebru](https://github.com/ebruispir/javascript-1-cross-module/tree/master/week-3) | | | | |
 [TOP](#javascript-1)
 
 
