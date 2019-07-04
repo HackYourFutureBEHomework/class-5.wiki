@@ -249,7 +249,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Mesut](https://github.com/Efiloglu/javascript-1-homework) |  |  |  |  |
 | [Berihu](https://github.com/Berihugebre/javascript-1-homework/tree/master/week-3) |:wavy_dash:  |  |  |  |
 | [Ebru](https://github.com/ebruispir/javascript-1-homework/tree/master/week-3) |:wavy_dash:| | | |
-| [Saliha](https://github.com/saliha54/javascript-1-homework) | :wavy_dash: |  |  |  |
+| [Saliha](https://github.com/saliha54/javascript-1-homework) | :green_heart: | the required ones are complete. Working on the challenges. |  |  |
 
 ### Project Check-Off 3
 
@@ -266,10 +266,8 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | [Mesut](https://github.com/Efiloglu/javascript-1-homework) |  |  |  |  |
 | [Berihu](https://github.com/Berihugebre/javascript-1-cross-module/tree/master/week-3) |  |  |  |  |
 | [Ebru](https://github.com/ebruispir/javascript-1-cross-module/tree/master/week-3) | | | | |
-[TOP](#javascript-1)
 | [Saliha](https://github.com/saliha54/javascript-1-cross-module/tree/master/week-3)| :wavy_dash: | | | |
-
-
+[TOP](#javascript-1)
 ___
 ___
 ### <a href="https://hackyourfuture.be" target="_blank"><img src="https://pbs.twimg.com/profile_images/984474625009741824/Bs_qKx6-_400x400.jpg" width="100" height="100"></img></a>
