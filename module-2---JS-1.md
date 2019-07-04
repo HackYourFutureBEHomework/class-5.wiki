@@ -250,6 +250,8 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Berihu](https://github.com/Berihugebre/javascript-1-homework/tree/master/week-3) |:wavy_dash:  |  |  |  |
 | [Ebru](https://github.com/ebruispir/javascript-1-homework/tree/master/week-3) |:wavy_dash:| | | |
 | [Saliha](https://github.com/saliha54/javascript-1-homework) | :wavy_dash: | the required ones are complete. Working on the challenges. |  |  |
+| [Hakan](https://github.com/hakanErgin/javascript-1-homework/tree/master/week-3) |  :wavy_dash:|  |  |  |
+
 
 ### Project Check-Off 3
 
