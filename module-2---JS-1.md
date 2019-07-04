@@ -124,11 +124,11 @@ Let us know in your comment on how it's going with the [LearnGitBranching exerci
 | [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Hakan](https://github.com/hakanErgin/class-5/blob/master/bios/hakan.md) | :green_heart: | sent pull request | :green_heart: | [you're in](https://github.com/hackyourfuturebehomework/class-5/tree/master/bios) |
 | [Nelson](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/nelson.md) | :green_heart:  |I finished the homework <br> but I need to read more about Git. | :green_heart:  | Merged! [check it out](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/nelson.md) |
-| [Jamal](https://github.com/jamalayubi/javascript-1-homework) | :green_heart: |  Done |  |  |
+| [Jamal](https://github.com/jamalayubi/javascript-1-homework) | :green_heart: |  Done | 💚   |  |
 | [Mesut](https://github.com/Efiloglu/class-5/blob/master/bios/mesut.md) |:green_heart:| sent a pull request | :green_heart: | [all set!](https://github.com/hackyourfuturebehomework/class-5/blob/master/bios/mesut.md) |
 | [Kelemu](https://github.com/kelemu-2019/class-5/blob/master/bios/kelemu.md) |:green_heart:  |  | 💚  | [you're live](https://github.com/hackyourfuturebehomework/class-5/blob/master/bios/kelemu.md) |
 | [Rahime](https://github.com/rcmzyildiz/class-5/tree/master/bios) | :green_heart: |I have done again and sent pull request  | 💚   | your daughter looks too happy about the weather |
-| [Heghine](https://github.com/HeghineB/class-5/tree/master/bios) | :green_heart: | sent  the pull request | :green_heart: | [check it out](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/ebru.md) |
+| [Heghine](https://github.com/HeghineB/class-5/tree/master/bios) | :green_heart: | sent the pull request | :green_heart: | [check it out](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/ebru.md) |
 |[Ebru ](https://github.com/ebruispir/class-5/tree/master/bios)|:green_heart: | | 💚  | |
 |[Harun](https://github.com/prgrmfl/class-5/blob/master/bios/harun.md)| :green_heart: |  | 💚   |  |
 | Saliha |:green_heart: | | 💚 | [right here](https://github.com/HackYourFutureBEHomework/class-5/blob/master/bios/saliha.md) |
