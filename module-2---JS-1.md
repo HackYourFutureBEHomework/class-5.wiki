@@ -249,7 +249,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Mesut](https://github.com/Efiloglu/javascript-1-homework) |  |  |  |  |
 | [Berihu](https://github.com/Berihugebre/javascript-1-homework/tree/master/week-3) |:wavy_dash:  |  |  |  |
 | [Ebru](https://github.com/ebruispir/javascript-1-homework/tree/master/week-3) |:wavy_dash:| | | |
-| [Saliha](https://github.com/saliha54/javascript-1-homework) | :green_heart: | the required ones are complete. Working on the challenges. |  |  |
+| [Saliha](https://github.com/saliha54/javascript-1-homework) | :wavy_dash: | the required ones are complete. Working on the challenges. |  |  |
 
 ### Project Check-Off 3
 
