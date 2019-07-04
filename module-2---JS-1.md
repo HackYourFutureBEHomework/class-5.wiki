@@ -184,7 +184,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Harun](https://github.com/prgrmfl/javascript-1-homework/tree/master/week-2) | :seedling: |   | 💚 :shipit:  |  |
 | [Hakan](https://github.com/hakanErgin/javascript-1-homework/tree/master/week-2) | 💚  |done with the essentials, will be looking at the optional challenges thru the week| :green_heart:  |  |
 | [Ebru](https://github.com/ebruispir/javascript-1-homework/tree/master/week-2) | :green_heart:|  | :+1: | you're on the right assignments |
-| [Saliha](https://github.com/saliha54/javascript-1-homework) | :green_heart: |  |  |  |
+| [Saliha](https://github.com/saliha54/javascript-1-homework) | :green_heart: |  | 💚   |  |
 | [Rahime](https://github.com/rcmzyldz/javascript-1-homework/tree/master/week-2) | :wavy_dash:  |  |  |  |
 | [Kelemu] | :wavy_dash:  |  |  |  |
 
