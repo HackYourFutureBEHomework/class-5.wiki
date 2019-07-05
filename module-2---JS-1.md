@@ -141,7 +141,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) | :green_heart: | Check it please!  | :warning:  | can you fix the link? this one opens to your homework |
-| [Fatma](https://github.com/fgsumer/javascript-1-cross-module/tree/master/week-1)| :green_heart: |  |  |  |
+| [Fatma](https://github.com/fgsumer/javascript-1-cross-module/tree/master/week-1)| :green_heart: |  | :green_heart:  | Good work! little tip: it can be confusing to use the same name for global variables and function parameters  |
 | [Berihu](https://github.com/Berihugebre/javascript-1-cross-module) |:green_heart: | Updated!| :green_heart: |   |
 | [Aimal](https://github.com/Aimal-Maarij/javascript-1-homework/tree/master/week-1)|  |  |  |  |
 | [Hakan](https://github.com/hakanErgin/javascript-1-cross-module/tree/master/week-1) |  :green_heart: | updated again | :green_heart: | all set!  Function specifications define the arguments and return values for a function, your math functions take the correct arguments but still return ```undefined```.  take a look at [this solution](https://github.com/saliha54/javascript-1-cross-module/blob/master/week-1/calc.html). (i'm getting picky here, good work!)  |
