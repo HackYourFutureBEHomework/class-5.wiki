@@ -242,7 +242,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | --- | --- | --- | --- | --- |
 | Star Student | :question: | I'm having trouble with ```const``` vs. ```var``` | :shipit: | check out [this video](https://tylermcginnis.com/var-let-const/) |
 |  | | | | |
-| [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
+| [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)| :green_hearth: | :seedling: are done, still working on the others |  |  |
 | [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-3) | :wavy_dash: |  Thanks. Maybe the problem is  I didn't understand the exercise so well. But I read it again and I did an update following your advice. This challenge makes me think  a lot :sweat:| :warning: | :+1: it is a hard challenge, props for making it this far! some tips: 1. try if/else constructs instead of ternary, they can be easier to debug since you can step through them (you also can't accidentally return a value like you did in the final ```: a==b ;```) 2. use only ```===``` - this operator is easier to understand than ```==``` so it will make your function easier to debug |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
@@ -261,7 +261,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | --- | --- | --- | --- | --- |
 | Star Student | :question: | how are ```onclick``` and ```id``` different? | :shipit: | [onclick](https://www.w3schools.com/tags/ev_onclick.asp) makes an element do something, the ```id``` is just for finding the element later  |
 |  | | | | |
-| [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
+| [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)| :wavy_dash: |  |  |  |
 | [Nelson](https://github.com/NelsonNaja/javascript-1-cross-module/tree/master/week-3) | :green_heart: |[Link of Project](https://nelsonnaja.github.io/javascript-1-cross-module/week-3/index.html)  | :warning: | ```do_math```: take a look at [Ebru's solution](https://github.com/ebruispir/javascript-1-cross-module/tree/master/week-3). the goal of that function is to practice using [functions as arguments](https://github.com/janke-learning/function-exercises/blob/master/functions-as-arguments.md). Otherwise great work! nice ui   |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
