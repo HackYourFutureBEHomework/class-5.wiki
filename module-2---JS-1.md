@@ -247,7 +247,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
 | [Mesut](https://github.com/Efiloglu/javascript-1-homework) |  |  |  |  |
-| [Berihu](https://github.com/Berihugebre/javascript-1-homework/tree/master/week-3) |:green_heart:  | Waiting your comments | :warning:  | :+1:.  just a little thing on "expanding expressions", one test case isn't enough |
+| [Berihu](https://github.com/Berihugebre/javascript-1-homework/tree/master/week-3) |:green_heart:  | more test cases added | :warning:  | :+1:.  just a little thing on "expanding expressions", one test case isn't enough |
 | [Ebru](https://github.com/ebruispir/javascript-1-homework/tree/master/week-3) |:wavy_dash:| | | |
 | [Saliha](https://github.com/saliha54/javascript-1-homework) | :wavy_dash: | the required ones are complete. Working on the challenges. |  |  |
 | [Hakan](https://github.com/hakanErgin/javascript-1-homework/tree/master/week-3) |  :wavy_dash:|  |  |  |
