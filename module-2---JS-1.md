@@ -175,7 +175,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | --- | --- | --- | --- | --- |
 | Star Student | :question: | I'm having trouble with ```const``` vs. ```var``` | :shipit: | check out [this video](https://tylermcginnis.com/var-let-const/) |
 |  | | | | |
-| [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-2)| :wavy_dash: |  |  |  |
+| [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-2)| :green_heart: | :seedling: are done, still working on others |  |  |
 | [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-2) |:green_heart: |  | :green_heart: :shipit:  | check your PR about the reference-type-exercises  |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |:wavy_dash: |  | :shipit: | moving this to slack |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) | 💚 |  | 💚  |  |
@@ -242,7 +242,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | --- | --- | --- | --- | --- |
 | Star Student | :question: | I'm having trouble with ```const``` vs. ```var``` | :shipit: | check out [this video](https://tylermcginnis.com/var-let-const/) |
 |  | | | | |
-| [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)|  |  |  |  |
+| [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)| 💚  | :seedling: are done, still working on others |  |  |
 | [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-3) | :wavy_dash: |  Thanks. Maybe the problem is  I didn't understand the exercise so well. But I read it again and I did an update following your advice. This challenge makes me think  a lot :sweat:| :warning: | :+1: it is a hard challenge, props for making it this far! some tips: 1. try if/else constructs instead of ternary, they can be easier to debug since you can step through them (you also can't accidentally return a value like you did in the final ```: a==b ;```) 2. use only ```===``` - this operator is easier to understand than ```==``` so it will make your function easier to debug |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
