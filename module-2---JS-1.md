@@ -262,7 +262,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | Star Student | :question: | how are ```onclick``` and ```id``` different? | :shipit: | [onclick](https://www.w3schools.com/tags/ev_onclick.asp) makes an element do something, the ```id``` is just for finding the element later  |
 |  | | | | |
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-1)| :wavy_dash: |  |  |  |
-| [Nelson](https://github.com/NelsonNaja/javascript-1-cross-module/tree/master/week-3) | :green_heart: |[Link of Project](https://nelsonnaja.github.io/javascript-1-cross-module/week-3/index.html)  | :warning: | ```do_math```: take a look at [Ebru's solution](https://github.com/ebruispir/javascript-1-cross-module/tree/master/week-3). the goal of that function is to practice using [functions as arguments](https://github.com/janke-learning/function-exercises/blob/master/functions-as-arguments.md). Otherwise great work! nice ui   |
+| [Nelson](https://github.com/NelsonNaja/javascript-1-cross-module/tree/master/week-3) | :green_heart: |I fixed it :sunny: <br> [Link of Project](https://nelsonnaja.github.io/javascript-1-cross-module/week-3/index.html)  | :warning: | ```do_math```: take a look at [Ebru's solution](https://github.com/ebruispir/javascript-1-cross-module/tree/master/week-3). the goal of that function is to practice using [functions as arguments](https://github.com/janke-learning/function-exercises/blob/master/functions-as-arguments.md). Otherwise great work! nice ui   |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
 | [Mesut](https://github.com/Efiloglu/javascript-1-homework) |  |  |  |  |
