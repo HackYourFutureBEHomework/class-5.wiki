@@ -268,7 +268,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | [Mesut](https://github.com/Efiloglu/javascript-1-homework) |  |  |  |  |
 | [Berihu](https://github.com/Berihugebre/javascript-1-cross-module/tree/master/week-3) |  |  |  |  |
 | [Ebru](https://github.com/ebruispir/javascript-1-cross-module/tree/master/week-3) |:green_heart: | | :green_heart: | cleanly written |
-| [Saliha](https://github.com/saliha54/javascript-1-cross-module/tree/master/week-3)| :wavy_dash: | | | |
+| [Saliha](https://github.com/saliha54/javascript-1-cross-module/tree/master/week-3)| :green_heart:  | [Link][https://saliha54.github.io/javascript-1-cross-module/week-3/index.html] | | |
 [TOP](#javascript-1)
 ___
 ___
