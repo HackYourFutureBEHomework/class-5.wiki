@@ -266,7 +266,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |  |  |  |  |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
 | [Mesut](https://github.com/Efiloglu/javascript-1-homework) |  |  |  |  |
-| [Berihu](https://github.com/Berihugebre/javascript-1-cross-module/tree/master/week-3) |:wavy_dash:  | [Here](https://htmlpreview.github.io/?https://github.com/Berihugebre/javascript-1-cross-module/blob/master/week-3/calc/index.html)  |  :shipit: | do a ```typeof``` test for ```a```.  then search a little about reading values from inputs. (hint, there's a default type for everything coming out of an input)  |
+| [Berihu](https://github.com/Berihugebre/javascript-1-cross-module/tree/master/week-3) |:green_heart:  | [Here](https://htmlpreview.github.io/?https://github.com/Berihugebre/javascript-1-cross-module/blob/master/week-3/index.html)  |  :shipit: | do a ```typeof``` test for ```a```.  then search a little about reading values from inputs. (hint, there's a default type for everything coming out of an input)  |
 | [Ebru](https://github.com/ebruispir/javascript-1-cross-module/tree/master/week-3) |:green_heart: | | :green_heart: | cleanly written |
 | [Saliha](https://github.com/saliha54/javascript-1-cross-module/tree/master/week-3)| :green_heart:  | [Link](https://saliha54.github.io/javascript-1-cross-module/week-3/index.html) | | |
 [TOP](#javascript-1)
