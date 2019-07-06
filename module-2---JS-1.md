@@ -250,7 +250,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Berihu](https://github.com/Berihugebre/javascript-1-homework/tree/master/week-3) |:green_heart:  | I hope now is fixed | :green_heart:  |  |
 | [Ebru](https://github.com/ebruispir/javascript-1-homework/tree/master/week-3) |:wavy_dash:| | | |
 | [Saliha](https://github.com/saliha54/javascript-1-homework) | :wavy_dash: | the required ones are complete. Working on the challenges. |  |  |
-| [Hakan](https://github.com/hakanErgin/javascript-1-homework/tree/master/week-3) |  :wavy_dash:|  |  |  |
+| [Hakan](https://github.com/hakanErgin/javascript-1-homework/tree/master/week-3) | :green_heart:  |  |  |  |
 
 
 ### Project Check-Off 3
@@ -270,6 +270,8 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | [Ebru](https://github.com/ebruispir/javascript-1-cross-module/tree/master/week-3) |:green_heart: | | :green_heart: | cleanly written |
 | [Saliha](https://github.com/saliha54/javascript-1-cross-module/tree/master/week-3)| :green_heart:  | [Link](https://saliha54.github.io/javascript-1-cross-module/week-3/index.html) | | |
 [TOP](#javascript-1)
+| [Hakan](https://github.com/hakanErgin/javascript-1-cross-module/tree/master/week-3) | :green_heart: | I had to cheat a little from others, hope that's fine. I did understand what's going on though while cheating 👍  |  |  |
+
 ___
 ___
 ### <a href="https://hackyourfuture.be" target="_blank"><img src="https://pbs.twimg.com/profile_images/984474625009741824/Bs_qKx6-_400x400.jpg" width="100" height="100"></img></a>
