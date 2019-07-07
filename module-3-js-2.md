@@ -5,7 +5,7 @@ a little description of the module
 ### Index
 * [shared notes](#shared-notes)
 * [materials & coaches](#materials-and-coaches)
-* [emoji dictionary](#emoji-dictionary)
+* [homework check-off process](https://github.com/be-hacking-hyf/homework-checkoff-tables)
 * [week 1](#week-1)
     * [homework check-off 1](#homework-check-off-1)
     * [project check-off 1](#project-check-off-1)
@@ -34,30 +34,11 @@ __matierals__
 * [homeworks template repo](link to homework repo)
     * fork this repo to complete the assignments on your account
 * [cross-module project pt. x](link to project repo)
-    * fork this repo to complete the project on your account
-    
+    * fork this repo to complete the project on your account    
+
 __coaches__
 * [coach 1](link to github)
 * [coach 2](link to github)
-
-[TOP](#index)
-
----
-
-
-## Emoji Dictionary
-
-| emoji | who uses it | meaning |
-| --- | --- | --- |
-|  :wavy_dash: | student | started, in progress  | 
-| :question: | student | need help (after asking your fellow students!) | 
-| :green_heart: | student | think it's done | 
-| :green_heart: | coaches | homework is checked and OK |
-| :warning: | coaches | homework has a few issues, see comments and send a message on slack |
-| :shipit: | coaches | we've posted an answer to your question  | 
-| :star2: | coaches | you did something awesome |
-
-and [a whole bunch more emojis](https://gist.github.com/rxaviers/7360908) for fun.
 
 [TOP](#index)
 
