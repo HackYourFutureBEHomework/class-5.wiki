@@ -243,7 +243,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | Star Student | :question: | I'm having trouble with ```const``` vs. ```var``` | :shipit: | check out [this video](https://tylermcginnis.com/var-let-const/) |
 |  | | | | |
 | [Fatma](https://github.com/fgsumer/javascript-1-homework/tree/master/week-3)| :green_heart:  | :seedling: are done, still working on the others | :seedling:  |  |
-| [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-3) | :green_heart: |  Tasks  required / challenge 5/8 | :warning: | :+1: it is a hard challenge, props for making it this far! some tips: 1. try if/else constructs instead of ternary, they can be easier to debug since you can step through them (you also can't accidentally return a value like you did in the final ```: a==b ;```) 2. use only ```===``` - this operator is easier to understand than ```==``` so it will make your function easier to debug |
+| [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-3) | :green_heart: |  Tasks  required / challenge 5/8 | :seedling::dash::fire: | 🌟  |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) | :green_heart: |  | :seedling:  |  |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) |  |  |  |  |
 | [Mesut](https://github.com/Efiloglu/javascript-1-homework) |  |  |  |  |
