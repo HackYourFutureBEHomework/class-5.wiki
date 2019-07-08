@@ -179,7 +179,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Nelson](https://github.com/NelsonNaja/javascript-1-homework/tree/master/week-2) |:green_heart: |  | :green_heart: :shipit:  | check your PR about the reference-type-exercises  |
 | [Jamal](https://github.com/jamalayubi/javascript-1-homework) |💚 |  | :shipit: | moving this to slack |
 | [Ramzi](https://github.com/ramzisalem/javascript-1-homework) | 💚 |  | 💚  |  |
-| [Mesut](https://github.com/Efiloglu/javascript-1-homework) |  |  | :+1: | you're on the right assignments |
+| [Mesut](https://github.com/Efiloglu/javascript-1-homework) | :green_heart: |  | :+1: | you're on the right assignments |
 | [Berihu](https://github.com/Berihugebre/javascript-1-homework/tree/master/week-2) | 💚|  ready to be review |  :green_heart: | good job spotting the unreachable routes in "tracing conditionals"  |
 | [Harun](https://github.com/prgrmfl/javascript-1-homework/tree/master/week-2) | :seedling: |   | 💚 :shipit:  |  |
 | [Hakan](https://github.com/hakanErgin/javascript-1-homework/tree/master/week-2) | 💚  |done with the essentials, will be looking at the optional challenges thru the week| :green_heart:  |  |
