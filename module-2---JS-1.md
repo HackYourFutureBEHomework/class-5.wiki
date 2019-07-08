@@ -270,7 +270,7 @@ Add a row into this table with a link to your project repo.  Let us know on slac
 | [Ebru](https://github.com/ebruispir/javascript-1-cross-module/tree/master/week-3) |:green_heart: | | :green_heart: | cleanly written |
 | [Saliha](https://github.com/saliha54/javascript-1-cross-module/tree/master/week-3)| :green_heart:  | [Link](https://saliha54.github.io/javascript-1-cross-module/week-3/index.html) | 💚  | :+1: as usual |
 | [Harun](https://github.com/prgrmfl/javascript-1-cross-module/tree/master/week-3)|   |  | | |
-| [Hakan](https://github.com/hakanErgin/javascript-1-cross-module/tree/master/week-3) | :green_heart: | I had to cheat a little from others, hope that's fine. I did understand what's going on though while cheating 👍  | :green_heart:  | you mean you studied all available resources to understand what you were doing instead of blindly writing code? 🌟 for cheating! |
+| [Hakan](https://github.com/hakanErgin/javascript-1-cross-module/tree/master/week-3) | :green_heart: |exactly, I just couldn't come up with it myself. studied what I was cheating:) | :green_heart:  | you mean you studied all available resources to understand what you were doing instead of blindly writing code? 🌟 for cheating! |
 
 ___
 ___
