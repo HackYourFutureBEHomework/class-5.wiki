@@ -43,6 +43,24 @@ __coaches__
 [TOP](#index)
 
 ---
+## Emoji Dictionary
+
+| emoji | who uses it | meaning |
+| --- | --- | --- |
+|  :wavy_dash: | student | started, in progress  | 
+| :question: | student | need help (after asking your fellow students!) | 
+| :green_heart: | student | think it's done | 
+| :green_heart: | coaches | homework is checked and OK |
+| :warning: | coaches (and peers) | homework has a few issues, see comments and send a message on slack |
+| :shipit: | coaches (and peers) | we've posted an answer to your question  | 
+| :star2: | coaches (and peers) | you did something awesome |
+
+and [a whole bunch more emojis](https://gist.github.com/rxaviers/7360908) for fun.
+
+[TOP](#index)
+
+---
+
 
 ## Week 1
 
@@ -56,7 +74,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | --- | --- | --- | --- | --- |
 | [Star Student](https://www.badgerbadgerbadger.com) | :question: | I'm having trouble with ```const``` vs. ```var``` | :shipit: | check out [this video](https://tylermcginnis.com/var-let-const/) |
 | [Berihu](https://github.com/Berihugebre/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1) | :green_heart: | exercises 3 finished [Here](https://htmlpreview.github.io/?https://github.com/Berihugebre/HackYourFuture-Javascript2/blob/master/Week1/exercise/w1/index.html) |  |  |
-| [Nelson]| --- | --- | --- | --- |
+| [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)| --- | --- | --- | --- |
 
 ### Homework Check-Off 1
 https://github.com/segersrobbert/HackYourFuture-Javascript2/blob/master/Week1/MAKEME.md
@@ -67,7 +85,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | --- | --- | --- | --- | --- |
 | Star Student | :question: | how are ```onclick``` and ```id``` different? | :shipit: | [onclick](https://www.w3schools.com/tags/ev_onclick.asp) makes an element do something, the ```id``` is just for finding the element later  |
 |  | | | | |
-| [Nelson]| --- | --- | --- | --- |
+| [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/master/Week1/homework)| --- | --- | --- | --- |
 
 [TOP](#index)
 
