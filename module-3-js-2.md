@@ -1,6 +1,6 @@
-# Name of Module
+# JavaScript 2
 
-a little description of the module
+hi all, this is your home page for JS 2. It's yours to edit as you like
 
 ### Index
 * [shared notes](#shared-notes)
