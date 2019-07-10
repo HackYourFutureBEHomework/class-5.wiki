@@ -37,8 +37,8 @@ __matierals__
     * fork this repo to complete the project on your account    
 
 __coaches__
-* [coach 1](link to github)
-* [coach 2](link to github)
+* [Rob](https://github.com/segersrobbert)
+* [Kevin](https://github.com/KevinTss)
 
 [TOP](#index)
 
