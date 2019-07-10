@@ -74,7 +74,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | --- | --- | --- | --- | --- |
 | [Star Student](https://www.badgerbadgerbadger.com) | :question: | I'm having trouble with ```const``` vs. ```var``` | :shipit: | check out [this video](https://tylermcginnis.com/var-let-const/) |
 | [Berihu](https://github.com/Berihugebre/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1) | :green_heart: | exercises 3 finished [Here](https://htmlpreview.github.io/?https://github.com/Berihugebre/HackYourFuture-Javascript2/blob/master/Week1/exercise/w1/index.html) |  |  |
-| [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)| --- | --- | --- | --- |
+| [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)| :green_heart:  | --- | --- | --- |
 
 ### Homework Check-Off 1
 https://github.com/segersrobbert/HackYourFuture-Javascript2/blob/master/Week1/MAKEME.md
@@ -85,7 +85,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | --- | --- | --- | --- | --- |
 | Star Student | :question: | how are ```onclick``` and ```id``` different? | :shipit: | [onclick](https://www.w3schools.com/tags/ev_onclick.asp) makes an element do something, the ```id``` is just for finding the element later  |
 |  | | | | |
-| [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/master/Week1/homework)| --- | --- | --- | --- |
+| [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/master/Week1/homework)| :green_heart:  | --- | --- | --- |
 
 [TOP](#index)
 
