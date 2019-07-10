@@ -47,7 +47,8 @@ __coaches__
 ## Week 1
 
 
-### Homework Check-Off 1
+### Class Exercises Check-Off 1
+https://github.com/segersrobbert/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1
 
 Add a row into this table with a link to your homework repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
 
@@ -55,17 +56,18 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | --- | --- | --- | --- | --- |
 | [Star Student](https://www.badgerbadgerbadger.com) | :question: | I'm having trouble with ```const``` vs. ```var``` | :shipit: | check out [this video](https://tylermcginnis.com/var-let-const/) |
 | [Berihu](https://github.com/Berihugebre/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1) | :green_heart: | exercises 3 finished [Here](https://htmlpreview.github.io/?https://github.com/Berihugebre/HackYourFuture-Javascript2/blob/master/Week1/exercise/w1/index.html) |  |  |
+| [Nelson]| --- | --- | --- | --- |
 
+### Homework Check-Off 1
+https://github.com/segersrobbert/HackYourFuture-Javascript2/blob/master/Week1/MAKEME.md
 
-### Project Check-Off 1
-
-Add a row into this table with a link to your project repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
+Add a row into this table with a link to your homework repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
 
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
 | Star Student | :question: | how are ```onclick``` and ```id``` different? | :shipit: | [onclick](https://www.w3schools.com/tags/ev_onclick.asp) makes an element do something, the ```id``` is just for finding the element later  |
 |  | | | | |
-
+| [Nelson]| --- | --- | --- | --- |
 
 [TOP](#index)
 
