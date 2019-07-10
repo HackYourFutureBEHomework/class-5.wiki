@@ -87,7 +87,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
 | Star Student | :question: | how are ```onclick``` and ```id``` different? | :shipit: | [onclick](https://www.w3schools.com/tags/ev_onclick.asp) makes an element do something, the ```id``` is just for finding the element later  |
-| [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/master/Week1/homework)| :green_heart:  | I sent a PR (the same PR has the Class Exercises and Hw) [link](https://nelsonnaja.github.io/HackYourFuture-Javascript2/Week1/homework/) |  |   |
+| [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/master/Week1/homework)| :green_heart:  | I sent a PR (the same PR has the Class Exercises and Hw) [Link hw](https://nelsonnaja.github.io/HackYourFuture-Javascript2/Week1/homework/) |  |   |
 
 [TOP](#index)
 
