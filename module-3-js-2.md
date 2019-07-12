@@ -84,7 +84,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 |[Jamal](https://github.com/jamalayubi/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)| :green_heart: |Still working on 3rd exercise  | | |
 |[Hakan](https://github.com/hakanErgin/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | | | |
 |[Ramzi](https://github.com/ramzisalem/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | | | |
-|[Aimal](https://github.com/Aimal-Maarij/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | | | |
+|[Aimal](https://github.com/Aimal-Maarij/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | Finished with the exercise assignment.| | |
 
 
 ### Homework Check-Off 1
