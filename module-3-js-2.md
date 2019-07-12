@@ -85,6 +85,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 |[Hakan](https://github.com/hakanErgin/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | | | |
 |[Ramzi](https://github.com/ramzisalem/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | | | |
 |[Aimal](https://github.com/Aimal-Maarij/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | Finished with the exercise assignment.| | |
+|[Saliha](https://github.com/saliha54/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | | | |
 
 
 ### Homework Check-Off 1
@@ -98,6 +99,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/master/Week1/homework)| :green_heart:  | I sent a PR (the same PR has the Class Exercises and Hw) [Link hw](https://nelsonnaja.github.io/HackYourFuture-Javascript2/Week1/homework/) |  |   |
 | [Berihu](https://github.com/Berihugebre/HackYourFuture-Javascript2/tree/master/Week1/homework)| :green_heart:  | PR updated  |  |   |
 | [Hakan](https://github.com/hakanErgin/HackYourFuture-Javascript2/tree/master/Week1/homework)| 〰️ | 1.7 at MAKEME.md |  |   |
+| [Saliha](https://github.com/saliha54/HackYourFuture-Javascript2/tree/master/Week1/homework)| :green_heart: | |  |   |
 [TOP](#index)
 
 ---
