@@ -77,6 +77,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)| :green_heart:  | I finished 3 exercises (I sent a PR) |  |   |
 |[Fatma](https://github.com/fgsumer/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | | | |
 | [Ebru](https://github.com/ebruispir/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: |[link](http://htmlpreview.github.io/?https://github.com/ebruispir/HackYourFuture-Javascript2/blob/master/Week1/exercise/w1/index.html)|  |  |
+| [Kelemu](https://github.com/kelemu-2019/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: |[link]()|  |  |
 |[Rahime](https://github.com/rcmzyldz/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | | | |
 |[Harun](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)| :green_heart: | [link for it](https://prgrmfl.github.io/HackYourFuture-Javascript2/Week1/exercise/w1/) | | |
 |[Melrose](https://github.com/bockarie/HackYourFuture-Javascript2/blob/master/Week1/exercise/w1/index.js)| | | | |
