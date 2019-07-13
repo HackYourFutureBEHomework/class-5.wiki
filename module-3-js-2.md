@@ -81,7 +81,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 |[Rahime](https://github.com/rcmzyldz/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | | :warning:| Only made the exercises from class, still need to make the homework|
 |[Harun](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)| :green_heart: | [link for it](https://prgrmfl.github.io/HackYourFuture-Javascript2/Week1/exercise/w1/) | :warning: |Only made the exercises from class, still need to make the homework |
 |[Melrose](https://github.com/bockarie/HackYourFuture-Javascript2/blob/master/Week1/exercise/w1/index.js)| :green_heart:|[link] (https://github.com/bockarie/homewkjs2) |:warning: | You made your own repo, you should fork my repo and create a PR. Still need to make the homework|
-|[Jamal](https://github.com/jamalayubi/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)| :green_heart: |Still working on 3rd exercise  | | |
+|[Jamal](https://github.com/jamalayubi/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)| :green_heart: |Done  | | |
 |[Hakan](https://github.com/hakanErgin/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | | | |
 |[Ramzi](https://github.com/ramzisalem/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | | :green_heart:| |
 |[Aimal](https://github.com/Aimal-Maarij/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | Finished with the exercise assignment.|:warning: | Only made the exercises from class, still need to make the homework|
