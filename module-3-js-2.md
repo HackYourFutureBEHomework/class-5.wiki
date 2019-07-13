@@ -76,17 +76,17 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Berihu](https://github.com/Berihugebre/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1) | :green_heart: | exercises 3 finished [Here](https://htmlpreview.github.io/?https://github.com/Berihugebre/HackYourFuture-Javascript2/blob/master/Week1/exercise/w1/index.html) | :green_heart: | Great free code camp exercises!  |
 | [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)| :green_heart:  | I finished 3 exercises (I sent a PR) | :green_heart: |   |
 |[Fatma](https://github.com/fgsumer/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | | | |
-| [Ebru](https://github.com/ebruispir/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: |[link](http://htmlpreview.github.io/?https://github.com/ebruispir/HackYourFuture-Javascript2/blob/master/Week1/exercise/w1/index.html)|  |  |
+| [Ebru](https://github.com/ebruispir/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: |[link](http://htmlpreview.github.io/?https://github.com/ebruispir/HackYourFuture-Javascript2/blob/master/Week1/exercise/w1/index.html)| :warning: |  |
 | [Kelemu](https://github.com/kelemu-2019/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: |The Ex. [link](https://kelemu-2019.github.io/HackYourFuture-Javascript2/Week1/exercise/w1/index.html)|  |  |
-|[Rahime](https://github.com/rcmzyldz/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | | | |
-|[Harun](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)| :green_heart: | [link for it](https://prgrmfl.github.io/HackYourFuture-Javascript2/Week1/exercise/w1/) | | |
+|[Rahime](https://github.com/rcmzyldz/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | | :warning:| |
+|[Harun](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)| :green_heart: | [link for it](https://prgrmfl.github.io/HackYourFuture-Javascript2/Week1/exercise/w1/) | :warning:| |
 |[Melrose](https://github.com/bockarie/HackYourFuture-Javascript2/blob/master/Week1/exercise/w1/index.js)| :green_heart:|[link] (https://github.com/bockarie/homewkjs2) | | |
 |[Jamal](https://github.com/jamalayubi/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)| :green_heart: |Still working on 3rd exercise  | | |
 |[Hakan](https://github.com/hakanErgin/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | | | |
 |[Ramzi](https://github.com/ramzisalem/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | | | |
-|[Aimal](https://github.com/Aimal-Maarij/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | Finished with the exercise assignment.| | |
+|[Aimal](https://github.com/Aimal-Maarij/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | Finished with the exercise assignment.|:warning: | |
 |[Saliha](https://github.com/saliha54/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: |[Link](https://saliha54.github.io/HackYourFuture-Javascript2/Week1/exercise/w1/) | | |
-|[Mesut](https://github.com/Efiloglu/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: |:star2: | | |
+|[Mesut](https://github.com/Efiloglu/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | |:star2:| |
 
 
 ### Homework Check-Off 1
