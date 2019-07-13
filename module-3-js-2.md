@@ -77,9 +77,9 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)| :green_heart:  | I finished 3 exercises (I sent a PR) | :green_heart: |   |
 |[Fatma](https://github.com/fgsumer/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | | :warning:| |
 | [Ebru](https://github.com/ebruispir/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: |[link](http://htmlpreview.github.io/?https://github.com/ebruispir/HackYourFuture-Javascript2/blob/master/Week1/exercise/w1/index.html)| :warning: |  |
-| [Kelemu](https://github.com/kelemu-2019/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: |The Ex. [link](https://kelemu-2019.github.io/HackYourFuture-Javascript2/Week1/exercise/w1/index.html)|  |  |
+| [Kelemu](https://github.com/kelemu-2019/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: |The Ex. [link](https://kelemu-2019.github.io/HackYourFuture-Javascript2/Week1/exercise/w1/index.html)| :warning: |  |
 |[Rahime](https://github.com/rcmzyldz/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | | :warning:| |
-|[Harun](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)| :green_heart: | [link for it](https://prgrmfl.github.io/HackYourFuture-Javascript2/Week1/exercise/w1/) | :warning:| |
+|[Harun](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)| :green_heart: | [link for it](https://prgrmfl.github.io/HackYourFuture-Javascript2/Week1/exercise/w1/) | :warning: | |
 |[Melrose](https://github.com/bockarie/HackYourFuture-Javascript2/blob/master/Week1/exercise/w1/index.js)| :green_heart:|[link] (https://github.com/bockarie/homewkjs2) | | |
 |[Jamal](https://github.com/jamalayubi/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)| :green_heart: |Still working on 3rd exercise  | | |
 |[Hakan](https://github.com/hakanErgin/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | | | |
