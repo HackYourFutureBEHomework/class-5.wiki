@@ -73,8 +73,8 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
 | [Star Student](https://www.badgerbadgerbadger.com) | :question: | I'm having trouble with ```const``` vs. ```var``` | :shipit: | check out [this video](https://tylermcginnis.com/var-let-const/) |
-| [Berihu](https://github.com/Berihugebre/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1) | :green_heart: | exercises 3 finished [Here](https://htmlpreview.github.io/?https://github.com/Berihugebre/HackYourFuture-Javascript2/blob/master/Week1/exercise/w1/index.html) |  |  |
-| [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)| :green_heart:  | I finished 3 exercises (I sent a PR) |  |   |
+| [Berihu](https://github.com/Berihugebre/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1) | :green_heart: | exercises 3 finished [Here](https://htmlpreview.github.io/?https://github.com/Berihugebre/HackYourFuture-Javascript2/blob/master/Week1/exercise/w1/index.html) | :green_heart: | Great free code camp exercises!  |
+| [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)| :green_heart:  | I finished 3 exercises (I sent a PR) | :green_heart: |   |
 |[Fatma](https://github.com/fgsumer/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | | | |
 | [Ebru](https://github.com/ebruispir/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: |[link](http://htmlpreview.github.io/?https://github.com/ebruispir/HackYourFuture-Javascript2/blob/master/Week1/exercise/w1/index.html)|  |  |
 | [Kelemu](https://github.com/kelemu-2019/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: |The Ex. [link](https://kelemu-2019.github.io/HackYourFuture-Javascript2/Week1/exercise/w1/index.html)|  |  |
