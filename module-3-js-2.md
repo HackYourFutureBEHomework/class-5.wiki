@@ -105,8 +105,9 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Mesut](https://github.com/Efiloglu/HackYourFuture-Javascript2/tree/master/Week1/homework)| :green_heart: |[Link](https://efiloglu.github.io/HackYourFuture-Javascript2/Week1/homework/) || |
 | [Rahime](https://github.com/rcmzyldz/HackYourFuture-Javascript2/tree/master/Week1/homework)|  :green_heart: |  | | |
 | [Ebru](https://github.com/ebruispir/HackYourFuture-Javascript2/tree/master/Week1/homework)| :green_heart: |[Link](https://ebruispir.github.io/HackYourFuture-Javascript2/Week1/homework/)  | | |
+| [Kelemu](https://github.com/kelemu-2019/HackYourFuture-Javascript2/tree/master/Week1/homework)|:wavy_dash:| | | |
 | [Fatma](https://github.com/fgsumer/HackYourFuture-Javascript2/tree/master/Week1/homework) |:green_heart:| | | |
-| [Jamal](https://github.com/jamalayubi/HackYourFuture-Javascript2/tree/master/Week1/homework) |:wavy_dash:| | | | [Kelemu](https://github.com/kelemu-2019/HackYourFuture-Javascript2/tree/master/Week1/homework) |:wavy_dash:| | | 
+| [Jamal](https://github.com/jamalayubi/HackYourFuture-Javascript2/tree/master/Week1/homework) |:wavy_dash:| | |  
 
 
 [TOP](#index)
