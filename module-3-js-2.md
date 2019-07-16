@@ -128,7 +128,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | Star Student | :question: | I'm having trouble with ```const``` vs. ```var``` | :shipit: | check out [this video](https://tylermcginnis.com/var-let-const/) |
 |  | | | | |
 | [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/master/Week2/homework)|  :wavy_dash:  |   |  |
-| [Mesut](https://github.com/Efiloglu/HackYourFuture-Javascript2/tree/master/Week2/js2-2(exercises))|  :green_heart:|[ex1](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/js2-2(exercises)/exercise1.html) - [ex2](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/js2-2(exercises)/exercise2.html) - [ex3](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/js2-2(exercises)/exercise3.html) - [ex4](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/js2-2(exercises)/exercise4.html) |  |  | 
+| [Mesut](https://github.com/Efiloglu/HackYourFuture-Javascript2/tree/master/Week2/js2-2(exercises))|  :green_heart:|[ex1](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/js2-2(exercises)/exercise1.html) - [ex2](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/js2-2(exercises)/exercise2.html) - [ex3](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/js2-2(exercises)/exercise3.html) - [ex4](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/js2-2(exercises)/exercise4.html) |  | Your links are not reachable | 
 ### Homework Check-Off 2
 
 Add a row into this table with a link to your project repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
