@@ -109,7 +109,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Kelemu](https://github.com/kelemu-2019/HackYourFuture-Javascript2/tree/master/Week1/homework)|:wavy_dash:| | | |
 | [Fatma](https://github.com/fgsumer/HackYourFuture-Javascript2/tree/master/Week1/homework) |:green_heart:| | | |
 | [Jamal](https://github.com/jamalayubi/HackYourFuture-Javascript2/tree/master/Week1/homework) |:wavy_dash:| | | 
-| [Aimal](https://github.com/Aimal-Maarij/HackYourFuture-Javascript2/tree/master/Week1/homework) |:green_heart:| | | | 
+| [Aimal](https://github.com/Aimal-Maarij/HackYourFuture-Javascript2/tree/master/Week1/homework) |:green_heart:|[1st](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/js2-2(exercises)/exercise1.html)[2nd](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/js2-2(exercises)/exercise2.html)[3rd](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/js2-2(exercises)/exercise3.html)[4th](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/js2-2(exercises)/exercise4.html)| | | 
 
 
 [TOP](#index)
@@ -127,7 +127,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | --- | --- | --- | --- | --- |
 | Star Student | :question: | I'm having trouble with ```const``` vs. ```var``` | :shipit: | check out [this video](https://tylermcginnis.com/var-let-const/) |
 |  | | | | |
-| [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/master/Week2/homework)|  :wavy_dash:  |   |  |   |
+| [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/master/Week2/homework)|  :wavy_dash:  |   |  |   |[Mesut](https://github.com/Efiloglu/HackYourFuture-Javascript2/tree/master/Week2/js2-2(exercises)) |:green_heart:| | | |
 ### Homework Check-Off 2
 
 Add a row into this table with a link to your project repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
