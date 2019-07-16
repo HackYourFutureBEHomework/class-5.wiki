@@ -127,18 +127,18 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | --- | --- | --- | --- | --- |
 | Star Student | :question: | I'm having trouble with ```const``` vs. ```var``` | :shipit: | check out [this video](https://tylermcginnis.com/var-let-const/) |
 |  | | | | |
-| [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/master/Week2/homework)|  :wavy_dash:  |   |  |
+| [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/master/Week2/homework)|  :green_heart: |  [Array Exercises] (https://nelsonnaja.github.io/HackYourFuture-Javascript2/Week2/homework/class-exercise-array.html) <br> [JSON Exercises] (https://nelsonnaja.github.io/HackYourFuture-Javascript2/Week2/homework/class-exercise-json.html)|  |
 | [Mesut](https://github.com/Efiloglu/HackYourFuture-Javascript2/tree/master/Week2/js2-2(exercises))|  :green_heart:|[ex1](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/js2-2(exercises)/exercise1.html) - [ex2](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/js2-2(exercises)/exercise2.html) - [ex3](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/js2-2(exercises)/exercise3.html)(updated) - [ex4](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/js2-2(exercises)/exercise4.html) | :warning: | There is something wrong with the 3th exercice, good job for the others | 
 ### Homework Check-Off 2
 
-Add a row into this table with a link to your project repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
+Add a row into this table with a link to your homework repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
 
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
 | Star Student | :question: | how are ```onclick``` and ```id``` different? | :shipit: | [onclick](https://www.w3schools.com/tags/ev_onclick.asp) makes an element do something, the ```id``` is just for finding the element later  |
 |  | | | | |
 |[Mesut](https://github.com/Efiloglu/HackYourFuture-Javascript2/blob/master/Week2/homework)|:wavy_dash:|   |  |
-
+| [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/master/Week2/homework)|  :wavy_dash: |  |  |
 [TOP](#index)
 
 ---
