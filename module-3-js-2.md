@@ -138,7 +138,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | --- | --- | --- | --- | --- |
 | Star Student | :question: | how are ```onclick``` and ```id``` different? | :shipit: | [onclick](https://www.w3schools.com/tags/ev_onclick.asp) makes an element do something, the ```id``` is just for finding the element later  |
 |  | | | | |
-|[Mesut](https://github.com/Efiloglu/HackYourFuture-Javascript2/tree/master/Week2/homework)|:green_heart:|[maartjes-work](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/homework/maartjes-work.html) [map-filter](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/homework/map-filter.html)  |  |
+|[Mesut](https://github.com/Efiloglu/HackYourFuture-Javascript2/tree/master/Week2/homework)|:green_heart:|[maartjes-work](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/homework/maartjes-work.html) - [map-filter](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/homework/map-filter.html)  |  |
 | [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/master/Week2/homework)|  :wavy_dash: | [step1](https://nelsonnaja.github.io/HackYourFuture-Javascript2/Week2/homework/) |  |
 [TOP](#index)
 
