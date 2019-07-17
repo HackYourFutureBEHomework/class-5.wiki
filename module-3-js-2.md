@@ -74,7 +74,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | --- | --- | --- | --- | --- |
 | [Star Student](https://www.badgerbadgerbadger.com) | :question: | I'm having trouble with ```const``` vs. ```var``` | :shipit: | check out [this video](https://tylermcginnis.com/var-let-const/) |
 | [Berihu](https://github.com/Berihugebre/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1) | :green_heart: | exercises 3 finished [Here](https://htmlpreview.github.io/?https://github.com/Berihugebre/HackYourFuture-Javascript2/blob/master/Week1/exercise/w1/index.html) | :green_heart: | Great free code camp exercises!  |
-| [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)| :green_heart:  | I finished 3 exercises (I sent a PR) | :green_heart: |   |
+| [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/js2-w1/Week1/homework)| :green_heart:  | I finished 3 exercises (I sent a PR) | :green_heart: |   |
 |[Fatma](https://github.com/fgsumer/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | | :warning:| Only made the exercises from class, still need to make the homework|
 | [Ebru](https://github.com/ebruispir/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: |[link](http://htmlpreview.github.io/?https://github.com/ebruispir/HackYourFuture-Javascript2/blob/master/Week1/exercise/w1/index.html)| :warning: | Only made the exercises from class, still need to make the homework |
 | [Kelemu](https://github.com/kelemu-2019/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: |The Ex. [link](https://kelemu-2019.github.io/HackYourFuture-Javascript2/Week1/exercise/w1/index.html)| :warning: | Too many files. Only made the exercises from class, still need to make the homework |
@@ -97,7 +97,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
 | Star Student | :question: | how are ```onclick``` and ```id``` different? | :shipit: | [onclick](https://www.w3schools.com/tags/ev_onclick.asp) makes an element do something, the ```id``` is just for finding the element later  |
-| [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/master/Week1/homework)| :green_heart:  | I sent a PR (the same PR has the Class Exercises and Hw) [Link hw](https://nelsonnaja.github.io/HackYourFuture-Javascript2/Week1/homework/) |  |   |
+| [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/js2-w1/Week1/homework)| :green_heart:  | I sent a PR (the same PR has the Class Exercises and Hw) [Link hw](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/js2-w1/Week1/homework) |  |   |
 | [Berihu](https://github.com/Berihugebre/HackYourFuture-Javascript2/tree/master/Week1/homework)| :green_heart:  | PR updated  |  |   |
 | [Hakan](https://github.com/hakanErgin/HackYourFuture-Javascript2/tree/master/Week1/homework)| 💚  |  |  |   |
 | [Saliha](https://github.com/saliha54/HackYourFuture-Javascript2/tree/master/Week1/homework)| :green_heart: |[Link](https://saliha54.github.io/HackYourFuture-Javascript2/Week1/homework/) |  |   |
