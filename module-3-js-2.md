@@ -132,7 +132,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 |[Ebru](https://github.com/ebruispir/HackYourFuture-Javascript2/tree/JS-2-week-2/Week2/exercises)|:green_heart: |[Array and JSON exercises](http://htmlpreview.github.io/?https://github.com/ebruispir/HackYourFuture-Javascript2/blob/JS-2-week-2/Week2/exercises/index.html) | | |
 | Hakan |  :green_heart: | [Array and Json](https://github.com/hakanErgin/HackYourFuture-Javascript2/tree/2/Week2/exercise) |  |
 | [Saliha](https://github.com/ramzisalem/HackYourFuture-Javascript2/tree/master/Week2/homework/JSON%20%26%20Arrays)| :green_heart: | |  |   |
-|[Ramzi](https://github.com/ebruispir/HackYourFuture-Javascript2/tree/JS-2-week-2/Week2/exercises)|:green_heart: |[Array & JSON exercises](https://ramzisalem.github.io/HackYourFuture-Javascript2/Week2/homework/JSON%20&%20Arrays/exercises.html) | | |
+|[Ramzi](https://github.com/ebruispir/HackYourFuture-Javascript2/tree/JS-2-week-2/Week2/exercises)|:green_heart: |[Array & JSON](https://ramzisalem.github.io/HackYourFuture-Javascript2/Week2/homework/JSON%20&%20Arrays/exercises.html) | | |
 
 ### Homework Check-Off 2
 
