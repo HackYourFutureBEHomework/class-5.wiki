@@ -131,6 +131,8 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Mesut](https://github.com/Efiloglu/HackYourFuture-Javascript2/tree/master/Week2/js2-2(exercises))|  :green_heart:|[ex1](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/js2-2(exercises)/exercise1.html) - [ex2](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/js2-2(exercises)/exercise2.html) - [ex3](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/js2-2(exercises)/exercise3.html)(updated) - [ex4](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/js2-2(exercises)/exercise4.html) | :warning: | There is something wrong with the 3th exercice, good job for the others | 
 |[Ebru](https://github.com/ebruispir/HackYourFuture-Javascript2/tree/JS-2-week-2/Week2/exercises)|:green_heart: |[Array and JSON exercises](http://htmlpreview.github.io/?https://github.com/ebruispir/HackYourFuture-Javascript2/blob/JS-2-week-2/Week2/exercises/index.html) | | |
 | Hakan |  :green_heart: | [Array and Json](https://github.com/hakanErgin/HackYourFuture-Javascript2/tree/2/Week2/exercise) |  |
+| [Saliha](https://github.com/saliha54/HackYourFuture-Javascript2/tree/master/Week2)| :green_heart: | |  |   |
+
 ### Homework Check-Off 2
 
 Add a row into this table with a link to your homework repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
@@ -141,6 +143,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 |  | | | | |
 |[Mesut](https://github.com/Efiloglu/HackYourFuture-Javascript2/tree/master/Week2/homework)|:wavy_dash:|[maartjes-work](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/homework/maartjes-work.html) - [map-filter](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/homework/map-filter.html)  |  |
 | [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/js2-w2/Week2/homework)|  :green_heart: | [Step 1](https://nelsonnaja.github.io/HackYourFuture-Javascript2/Week2/homework/)<br> [Step 2*](https://nelsonnaja.github.io/HackYourFuture-Javascript2/Week2/homework/class-exercise-array.html) <br> [Step 3*](https://nelsonnaja.github.io/HackYourFuture-Javascript2/Week2/homework/class-exercise-json.html)<br> [Step 4](https://github.com/NelsonNaja/HackYourFuture-Javascript2/blob/js2-w2/Week2/homework/roverjs.jpg) <br> [Step 5](https://github.com/NelsonNaja/HackYourFuture-Javascript2/blob/js2-w2/Week2/homework/step5.md)<br> * Step 2 and 3 are the same like Class Exercises|  |
+| [Saliha](https://github.com/saliha54/HackYourFuture-Javascript2/tree/master/Week2/homework)| :green_heart: | |  |   |
 [TOP](#index)
 
 ---
