@@ -153,7 +153,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Saliha](https://github.com/saliha54/HackYourFuture-Javascript2/tree/master/Week2/homework)| :green_heart: | |  |   |
 |[Ebru](https://github.com/ebruispir/HackYourFuture-Javascript2/tree/JS-2-week-2/Week2/homework) |:green_heart: | | | |
 |[Hakan](https://github.com/hakanErgin/HackYourFuture-Javascript2/tree/2/Week2/homework) |:green_heart: | | | |
-|[Berihu](https://github.com/Berihugebre/HackYourFuture-Javascript2/tree/jsweek2/Week2) |:wavy_dash: | | | |
+|[Berihu](https://github.com/Berihugebre/HackYourFuture-Javascript2/tree/jsweek2/Week2) |:green_heart: | | | |
 |[Jamal](https://github.com/jamalayubi/HackYourFuture-Javascript2/tree/master/Week2) |:wavy_dash:| | | | | |
 |[Fatma](https://github.com/fgsumer/HackYourFuture-Javascript2/tree/master/Week2/homework)|:green_heart:|||
 [TOP](#index)
