@@ -136,6 +136,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 |[Kelemu](https://github.com/kelemu-2019/HackYourFuture-Javascript2/tree/master/Week2/Class%20Ex)|:wavy_dash: |Array| | |
 |[Berihu](https://github.com/Berihugebre/HackYourFuture-Javascript2/tree/jsweek2/Week2/classwork)|:green_heart: || | |
 |[Harun](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/master/Week2)| :green_heart: | [Array](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/master/Week2/class%20exercise%20array) [array_link](https://prgrmfl.github.io/HackYourFuture-Javascript2/Week2/class%20exercise%20array/) / [Json](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/master/Week2/class%20exercise%20json) [json_link](https://prgrmfl.github.io/HackYourFuture-Javascript2/Week2/class%20exercise%20json/) | | |
+|[Fatma] (https://github.com/fgsumer/HackYourFuture-Javascript2/tree/master/Week2/homework/exercises)|:green_heart:|||
 
 
 ### Homework Check-Off 2
