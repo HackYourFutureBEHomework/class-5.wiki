@@ -137,6 +137,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 |[Berihu](https://github.com/Berihugebre/HackYourFuture-Javascript2/tree/jsweek2/Week2/classwork)|:green_heart: || | |
 |[Harun](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/master/Week2)| :green_heart: | [Array](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/master/Week2/class%20exercise%20array) [array_link](https://prgrmfl.github.io/HackYourFuture-Javascript2/Week2/class%20exercise%20array/) / [Json](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/master/Week2/class%20exercise%20json) [json_link](https://prgrmfl.github.io/HackYourFuture-Javascript2/Week2/class%20exercise%20json/) | | |
 |[Fatma](https://github.com/fgsumer/HackYourFuture-Javascript2/tree/master/Week2/homework/exercises)|:green_heart:|||
+|[Jamal] (https://github.com/jamalayubi/HackYourFuture-Javascript2/tree/master/Week2) |:wavy_dash:| | | |
 
 
 ### Homework Check-Off 2
@@ -153,6 +154,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 |[Ebru](https://github.com/ebruispir/HackYourFuture-Javascript2/tree/JS-2-week-2/Week2/homework) |:wavy_dash: | | | |
 |[Hakan](https://github.com/hakanErgin/HackYourFuture-Javascript2/tree/2/Week2/homework) |:wavy_dash: | | | |
 |[Berihu](https://github.com/Berihugebre/HackYourFuture-Javascript2/tree/jsweek2/Week2) |:wavy_dash: | | | |
+|[Jamal] (https://github.com/jamalayubi/HackYourFuture-Javascript2/tree/master/Week2) |:wavy_dash:| | | |
 [TOP](#index)
 
 ---
