@@ -162,6 +162,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 |[Ramzi](https://github.com/ramzisalem/HackYourFuture-Javascript2/tree/master/Week2/homework) | :green_heart: | | | |
 |[Rahime](https://github.com/rcmzyldz/HackYourFuture-Javascript2/tree/master/Week2) |:wavy_dash:| | | | | |
 |[Kelemu](https://github.com/kelemu-2019/HackYourFuture-Javascript2/tree/master/Week2/homework/homework-Solution) |:green_heart:|[Link](https://kelemu-2019.github.io/HackYourFuture-Javascript2/Week2/homework/homework-Solution/index-map-filter-and-maartjes-work.html) | | | | |
+|[Melrose](https://github.com/bockarie/HackYourFuture-Javascript2/blob/master/Week2/homework/maartjes-work.j) |:wavy_dash:| | | | | |
 
 [TOP](#index)
 
