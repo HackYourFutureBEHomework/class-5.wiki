@@ -101,7 +101,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Berihu](https://github.com/Berihugebre/HackYourFuture-Javascript2/tree/master/Week1/homework)| :green_heart:  | PR updated  |  |   |
 | [Hakan](https://github.com/hakanErgin/HackYourFuture-Javascript2/tree/master/Week1/homework)| 💚  |  |  |   |
 | [Saliha](https://github.com/saliha54/HackYourFuture-Javascript2/tree/master/Week1/homework)| :green_heart: |[Link](https://saliha54.github.io/HackYourFuture-Javascript2/Week1/homework/) |  |   |
-| [Ramzi](https://github.com/ramzisalem/HackYourFuture-Javascript2/tree/master/Week1/homework)| :green_heart: |[Check it please](https://github.com/ramzisalem/HackYourFuture-Javascript2/tree/master/Week1/homework) |  |   |
+| [Ramzi](https://github.com/ramzisalem/HackYourFuture-Javascript2/tree/master/Week1/homework)| :green_heart: |[Check it please](https://ramzisalem.github.io/HackYourFuture-Javascript2/Week1/homework/index.html) |  |   |
 | [Mesut](https://github.com/Efiloglu/HackYourFuture-Javascript2/tree/master/Week1/homework)| :green_heart: |[Link](https://efiloglu.github.io/HackYourFuture-Javascript2/Week1/homework/) || |
 | [Rahime](https://github.com/rcmzyldz/HackYourFuture-Javascript2/tree/master/Week1/homework)|  :green_heart: |  | | |
 | [Ebru](https://github.com/ebruispir/HackYourFuture-Javascript2/tree/master/Week1/homework)| :green_heart: |[Link](https://ebruispir.github.io/HackYourFuture-Javascript2/Week1/homework/)  | | |
