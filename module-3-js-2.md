@@ -110,6 +110,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Fatma](https://github.com/fgsumer/HackYourFuture-Javascript2/tree/master/Week1/homework) |:green_heart:| | | |
 | [Jamal](https://github.com/jamalayubi/HackYourFuture-Javascript2/tree/master/Week1/homework) |:wavy_dash:| | | 
 | [Aimal](https://github.com/Aimal-Maarij/HackYourFuture-Javascript2/tree/master/Week1/homework) |:green_heart:|
+| [Melrose](https://github.com/bockarie/HackYourFuture-Javascript2/tree/master/Week1/homework) |:wavy_dash:| | |
 
 
 [TOP](#index)
