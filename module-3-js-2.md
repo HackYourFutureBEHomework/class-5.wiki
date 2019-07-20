@@ -161,6 +161,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 |[Harun](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/master/Week2/homework) | :green_heart: | [link](https://prgrmfl.github.io/HackYourFuture-Javascript2/Week2/homework/) | | |
 |[Ramzi](https://github.com/ramzisalem/HackYourFuture-Javascript2/tree/master/Week2/homework) | :green_heart: | | | |
 |[Rahime](https://github.com/rcmzyldz/HackYourFuture-Javascript2/tree/master/Week2) |:wavy_dash:| | | | | |
+|[Kelemu](https://github.com/kelemu-2019/HackYourFuture-Javascript2/tree/master/Week2/homework/homework-Solution) |:green_heart:| | | | | |
 
 [TOP](#index)
 
