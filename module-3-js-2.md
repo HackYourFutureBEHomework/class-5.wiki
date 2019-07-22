@@ -151,7 +151,8 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | Star Student | :question: | how are ```onclick``` and ```id``` different? | :shipit: | [onclick](https://www.w3schools.com/tags/ev_onclick.asp) makes an element do something, the ```id``` is just for finding the element later  |
 | | | | | |
 |[Mesut](https://github.com/Efiloglu/HackYourFuture-Javascript2/tree/master/Week2/homework)|:green_heart:|[maartjes-work](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/homework/maartjes-work.html) - [map-filter](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/homework/map-filter.html) - [JSON](https://efiloglu.github.io/HackYourFuture-Javascript2/Week2/homework/json.html) |  |
-| [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/js2-w2/Week2/homework)|  :green_heart: | [Step 1](https://nelsonnaja.github.io/HackYourFuture-Javascript2/Week2/homework/)<br> [Step 2*](https://nelsonnaja.github.io/HackYourFuture-Javascript2/Week2/homework/class-exercise-array.html) <br> [Step 3*](https://nelsonnaja.github.io/HackYourFuture-Javascript2/Week2/homework/class-exercise-json.html)<br> [Step 4](https://github.com/NelsonNaja/HackYourFuture-Javascript2/blob/js2-w2/Week2/homework/roverjs.jpg) <br> [Step 5](https://github.com/NelsonNaja/HackYourFuture-Javascript2/blob/js2-w2/Week2/homework/step5.md)<br> * Step 2 and 3 are the same Class Exercises|  |
+| [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/js2-w2/Week2/homework)|  :green_heart: | [Step 1](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/js2-w2/Week2/homework/maartjes-work.js) [Step 1](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/js2-w2/Week2/homework/map-filter.js) 
+<br> [Step 2*](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/js2-w2/Week2/homework/class-w2-array.js) <br> [Step 3*](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/js2-w2/Week2/homework/class-w2-json.js)<br> [Step 4](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/js2-w2/Week2/homework/roverjs.jpg) <br> [Step 5](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/js2-w2/Week2/homework/step5.md)<br> * Step 2 and 3 are the same Class Exercises|  |
 | [Saliha](https://github.com/saliha54/HackYourFuture-Javascript2/tree/master/Week2/homework)| :green_heart: | |  |   |
 |[Ebru](https://github.com/ebruispir/HackYourFuture-Javascript2/tree/JS-2-week-2/Week2/homework) |:green_heart: | | | |
 |[Hakan](https://github.com/hakanErgin/HackYourFuture-Javascript2/tree/2/Week2/homework) |:green_heart: | | | |
@@ -171,7 +172,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 ## Week 3
 
 
-### Homework Check-Off 3
+### Class Exercises  Check-Off 3
 
 Add a row into this table with a link to your homework repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
 
@@ -180,9 +181,9 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | Star Student | :question: | I'm having trouble with ```const``` vs. ```var``` | :shipit: | check out [this video](https://tylermcginnis.com/var-let-const/) |
 |  | | | | |
 
-### Project Check-Off 3
+### Homework Check-Off 3
 
-Add a row into this table with a link to your project repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
+Add a row into this table with a link to your homework  repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
 
 |  | your Emoji | your comments | coach emoji | coach comments |
 | --- | --- | --- | --- | --- |
