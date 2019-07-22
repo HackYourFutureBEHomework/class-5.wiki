@@ -179,7 +179,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | --- | --- | --- | --- | --- |
 | Star Student | :question: | I'm having trouble with ```const``` vs. ```var``` | :shipit: | check out [this video](https://tylermcginnis.com/var-let-const/) |
 |  | | | | |
-
+| [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/js2-w3/Week3/homework/) |  :wavy_dash:| | | |
 ### Homework Check-Off 3
 
 Add a row into this table with a link to your homework  repo.  Let us know on slack or with a mention when you've updated your line and need us to take a look
