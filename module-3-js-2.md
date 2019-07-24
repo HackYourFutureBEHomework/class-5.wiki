@@ -179,7 +179,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | --- | --- | --- | --- | --- |
 | Star Student | :question: | I'm having trouble with ```const``` vs. ```var``` | :shipit: | check out [this video](https://tylermcginnis.com/var-let-const/) |
 |  | | | | |
-| [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/js2-w3/Week3/homework/) |  :wavy_dash:| | | |
+| [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/js2-w3/Week3/homework/) |  :green_heart: |[link](https://nelsonnaja.github.io/HackYourFuture-Javascript2/Week3/homework/) | | |
 | [Jamal](https://github.com/jamalayubi/HackYourFuture-Javascript2/tree/master/Week1/homework) |:wavy_dash:| | | | | | |
 | [Berihu](https://github.com/Berihugebre/HackYourFuture-Javascript2) |  :wavy_dash:| | | |
 ### Homework Check-Off 3
@@ -191,7 +191,7 @@ Add a row into this table with a link to your homework  repo.  Let us know on sl
 | Star Student | :question: | how are ```onclick``` and ```id``` different? | :shipit: | [onclick](https://www.w3schools.com/tags/ev_onclick.asp) makes an element do something, the ```id``` is just for finding the element later  |
 |  | | | | |
 | [Berihu](https://github.com/Berihugebre/HackYourFuture-Javascript2/) |  :wavy_dash:| | | |
-
+| [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/js2-w3/Week3/homework/) |  :wavy_dash: | | | |
 
 [TOP](#index)
 
