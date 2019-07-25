@@ -192,7 +192,7 @@ Add a row into this table with a link to your homework  repo.  Let us know on sl
 | Star Student | :question: | how are ```onclick``` and ```id``` different? | :shipit: | [onclick](https://www.w3schools.com/tags/ev_onclick.asp) makes an element do something, the ```id``` is just for finding the element later  |
 |  | | | | |
 | [Berihu](https://github.com/Berihugebre/HackYourFuture-Javascript2/tree/jsweek3/Week3/homework) |  💚 | | | |
-| [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/js2-w3/Week3/homework/) |  :wavy_dash: | | | |
+| [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/js2-w3/Week3/homework/) |  :green_heart: | | | |
 | [Hakan](https://github.com/hakanErgin/HackYourFuture-Javascript2/tree/week-3/Week3/homework) | 💚 | | | |
 
 [TOP](#index)
