@@ -79,7 +79,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Ebru](https://github.com/ebruispir/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: |[link](http://htmlpreview.github.io/?https://github.com/ebruispir/HackYourFuture-Javascript2/blob/master/Week1/exercise/w1/index.html)| :warning: | Only made the exercises from class, still need to make the homework |
 | [Kelemu](https://github.com/kelemu-2019/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: |The Ex. [link](https://kelemu-2019.github.io/HackYourFuture-Javascript2/Week1/exercise/w1/index.html)| :warning: | Too many files. Only made the exercises from class, still need to make the homework |
 |[Rahime](https://github.com/rcmzyldz/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | | :warning:| Only made the exercises from class, still need to make the homework|
-|[Harun](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)| :green_heart: | [link for it](https://prgrmfl.github.io/HackYourFuture-Javascript2/Week1/exercise/w1/) | :warning: |Only made the exercises from class, still need to make the homework |
+|[Harun](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/week1/Week1/exercise/w1)| :green_heart: | | :warning: |Only made the exercises from class, still need to make the homework |
 |[Melrose](https://github.com/bockarie/HackYourFuture-Javascript2/blob/master/Week1/exercise/w1/index.js)| :green_heart:|[link] (https://github.com/bockarie/homewkjs2) |:warning: | You made your own repo, you should fork my repo and create a PR. Still need to make the homework|
 |[Jamal](https://github.com/jamalayubi/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)| :green_heart: |Done [link](https://github.com/jamalayubi/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1) | | |
 |[Hakan](https://github.com/hakanErgin/HackYourFuture-Javascript2/tree/master/Week1/exercise/w1)|:green_heart: | | :green_heart:| |
@@ -105,7 +105,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Mesut](https://github.com/Efiloglu/HackYourFuture-Javascript2/tree/master/Week1/homework)| :green_heart: |[Link](https://efiloglu.github.io/HackYourFuture-Javascript2/Week1/homework/) || |
 | [Rahime](https://github.com/rcmzyldz/HackYourFuture-Javascript2/tree/master/Week1/homework)|  :green_heart: |  | | |
 | [Ebru](https://github.com/ebruispir/HackYourFuture-Javascript2/tree/master/Week1/homework)| :green_heart: |[Link](https://ebruispir.github.io/HackYourFuture-Javascript2/Week1/homework/)  | | |
-| [Harun](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/master/Week1/homework)| :green_heart: | [Link to hw](https://prgrmfl.github.io/HackYourFuture-Javascript2/Week1/homework/)  | | |
+| [Harun](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/week1/Week1/homework)| :green_heart: |  | | |
 | [Kelemu](https://github.com/kelemu-2019/HackYourFuture-Javascript2/tree/master/Week1/homework/homework)|:green_heart:| [To visit the page](https://kelemu-2019.github.io/HackYourFuture-Javascript2/Week1/homework/homework/index.html)| | |
 | [Fatma](https://github.com/fgsumer/HackYourFuture-Javascript2/tree/master/Week1/homework) |:green_heart:| | | |
 | [Jamal](https://github.com/jamalayubi/HackYourFuture-Javascript2/tree/master/Week1/homework) |:wavy_dash:| | | 
@@ -136,7 +136,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 |[Ramzi](https://github.com/ebruispir/HackYourFuture-Javascript2/tree/JS-2-week-2/Week2/exercises)|:green_heart: |[Array & JSON](https://ramzisalem.github.io/HackYourFuture-Javascript2/Week2/homework/JSON%20&%20Arrays/exercises.html) | | |
 |[Kelemu](https://github.com/kelemu-2019/HackYourFuture-Javascript2/tree/master/Week2/Class%20Ex)|:wavy_dash: |Array| | |
 |[Berihu](https://github.com/Berihugebre/HackYourFuture-Javascript2/tree/jsweek2/Week2/classwork)|:green_heart: || | |
-|[Harun](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/master/Week2)| :green_heart: | [Array](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/master/Week2/class%20exercise%20array) [array_link](https://prgrmfl.github.io/HackYourFuture-Javascript2/Week2/class%20exercise%20array/) / [Json](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/master/Week2/class%20exercise%20json) [json_link](https://prgrmfl.github.io/HackYourFuture-Javascript2/Week2/class%20exercise%20json/) | | |
+|[Harun](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/week2/Week2)| :green_heart: | [Array](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/week2/Week2/class%20exercise%20array) / [Json](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/week2/Week2/class%20exercise%20json)  | | |
 |[Fatma](https://github.com/fgsumer/HackYourFuture-Javascript2/tree/master/Week2/homework/exercises)|:green_heart:|||
 |[Jamal](https://github.com/jamalayubi/HackYourFuture-Javascript2/tree/master/Week2) |:wavy_dash:| | | | | |
 |[Rahime](https://github.com/rcmzyldz/HackYourFuture-Javascript2/tree/master/Week2) |:wavy_dash:|[array exercises]( https://github.com/rcmzyldz/HackYourFuture-Javascript2/blob/master/Week2/exercises2.js)| | | | |
@@ -158,7 +158,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 |[Berihu](https://github.com/Berihugebre/HackYourFuture-Javascript2/tree/jsweek2/Week2) |:green_heart: | | | |
 |[Jamal](https://github.com/jamalayubi/HackYourFuture-Javascript2/tree/master/Week2) |:wavy_dash:| | | | | |
 |[Fatma](https://github.com/fgsumer/HackYourFuture-Javascript2/tree/master/Week2/homework)|:green_heart:|||
-|[Harun](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/master/Week2/homework) | :green_heart: | [link](https://prgrmfl.github.io/HackYourFuture-Javascript2/Week2/homework/) | | |
+|[Harun](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/week2/Week2/homework) | :green_heart: |  | | |
 |[Ramzi](https://github.com/ramzisalem/HackYourFuture-Javascript2/tree/master/Week2/homework) | :green_heart: | | | |
 |[Rahime](https://github.com/rcmzyldz/HackYourFuture-Javascript2/tree/master/Week2) |:wavy_dash:| | | | | |
 |[Kelemu](https://github.com/kelemu-2019/HackYourFuture-Javascript2/tree/master/Week2/homework/homework-Solution) |:green_heart:|[Link](https://kelemu-2019.github.io/HackYourFuture-Javascript2/Week2/homework/homework-Solution/index-map-filter-and-maartjes-work.html) | | | | |
