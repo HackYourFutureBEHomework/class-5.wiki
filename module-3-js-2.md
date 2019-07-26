@@ -184,6 +184,8 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Berihu](https://github.com/Berihugebre/HackYourFuture-Javascript2/tree/jsweek3/Week3/classwork) | :wavy_dash: | | | |
 | [Hakan]() | :wavy_dash: | | | |
 | [Ebru](https://github.com/ebruispir/HackYourFuture-Javascript2/tree/JS-2-week-3/Week3/homework) |:wavy_dash:| | | |
+| [Harun](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/week3/Week3/homework) |:wavy_dash:| | | |
+
 
 ### Homework Check-Off 3
 
