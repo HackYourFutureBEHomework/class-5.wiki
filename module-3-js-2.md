@@ -160,7 +160,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 |[Fatma](https://github.com/fgsumer/HackYourFuture-Javascript2/tree/master/Week2/homework)|:green_heart:|||
 |[Harun](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/week2/Week2/homework) | :green_heart: |  | | |
 |[Ramzi](https://github.com/ramzisalem/HackYourFuture-Javascript2/tree/master/Week2/homework) | :green_heart: | | | |
-|[Rahime](https://github.com/rcmzyldz/HackYourFuture-Javascript2/tree/master/Week2) |:wavy_dash:| | | | | |
+|[Rahime](https://github.com/rcmzyldz/HackYourFuture-Javascript2/tree/master/Week2) |:green_heart:|[map-filter](https://github.com/rcmzyldz/HackYourFuture-Javascript2/blob/master/Week2/map-filter.js) [maartjes-work](https://github.com/rcmzyldz/HackYourFuture-Javascript2/blob/master/Week2/maartjes-work.js) | | | | |
 |[Kelemu](https://github.com/kelemu-2019/HackYourFuture-Javascript2/tree/master/Week2/homework/homework-Solution) |:green_heart:|[Link](https://kelemu-2019.github.io/HackYourFuture-Javascript2/Week2/homework/homework-Solution/index-map-filter-and-maartjes-work.html) | | | | |
 |[Melrose](https://github.com/bockarie/HackYourFuture-Javascript2/blob/master/Week2/homework/maartjes-work.j) |:wavy_dash:| | | | | |
 
