@@ -138,7 +138,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 |[Berihu](https://github.com/Berihugebre/HackYourFuture-Javascript2/tree/jsweek2/Week2/classwork)|:green_heart: || | |
 |[Harun](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/week2/Week2)| :green_heart: | [Array](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/week2/Week2/class%20exercise%20array) / [Json](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/week2/Week2/class%20exercise%20json)  | | |
 |[Fatma](https://github.com/fgsumer/HackYourFuture-Javascript2/tree/master/Week2/homework/exercises)|:green_heart:|||
-|[Jamal](https://github.com/jamalayubi/HackYourFuture-Javascript2/tree/master/Week2) |:wavy_dash:| | | | | |
+|[Jamal](https://github.com/jamalayubi/HackYourFuture-Javascript2/tree/master/Week2) |:green_heart:| | | | | |
 |[Rahime](https://github.com/rcmzyldz/HackYourFuture-Javascript2/tree/master/Week2) |:green_heart:|[array exercises]( https://github.com/rcmzyldz/HackYourFuture-Javascript2/blob/master/Week2/exercises2.js) [JSON](https://github.com/rcmzyldz/HackYourFuture-Javascript2/blob/master/Week2/json.js)| | | | |
 
 
