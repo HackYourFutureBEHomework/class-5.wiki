@@ -134,7 +134,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Hakan](https://github.com/hakanErgin/HackYourFuture-Javascript2/tree/2/Week2/exercise)|  :green_heart: | updated! | :warning: | Hey Hakan, the first ex is not following instructions, if I pass a parameter, I get only one item. Try your best to solve it 😊 |
 | [Saliha](https://github.com/saliha54/HackYourFuture-Javascript2/tree/master/Week2)| :green_heart: | |  :green_heart:|   |
 |[Ramzi](https://github.com/ebruispir/HackYourFuture-Javascript2/tree/JS-2-week-2/Week2/exercises)|:green_heart: |[Array & JSON](https://ramzisalem.github.io/HackYourFuture-Javascript2/Week2/homework/JSON%20&%20Arrays/exercises.html) | | |
-|[Kelemu](https://github.com/kelemu-2019/HackYourFuture-Javascript2/tree/master/Week2/Class%20Ex)|:wavy_dash: |Array| | |
+|[Kelemu](https://github.com/kelemu-2019/HackYourFuture-Javascript2/tree/master/Week2/Class%20Ex)|:green_heart: |Array| | |
 |[Berihu](https://github.com/Berihugebre/HackYourFuture-Javascript2/tree/jsweek2/Week2/classwork)|:green_heart: || | |
 |[Harun](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/week2/Week2)| :green_heart: | [Array](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/week2/Week2/class%20exercise%20array) / [Json](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/week2/Week2/class%20exercise%20json)  | | |
 |[Fatma](https://github.com/fgsumer/HackYourFuture-Javascript2/tree/master/Week2/homework/exercises)|:green_heart:|||
