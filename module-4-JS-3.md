@@ -1,4 +1,4 @@
-# JavaScript 3 !
+# JavaScript 3
 
 hi all, this is your home page for JS 3.  It's yours to edit as you like
 
@@ -17,13 +17,13 @@ hi all, this is your home page for JS 3.  It's yours to edit as you like
 https://www.quora.com/What-is-the-difference-between-arguments-and-parameters-in-JavaScript
 
 
-[TOP](#javascript-1)
+[TOP](#javascript-3)
 
 ---
 
 ## materials and coaches
 
-* JavaScript 1: [beta](https://github.com/be-hacking-hyf/javascrpt-1) (the one you used in class), [original](https://github.com/HackYourFutureBelgium/JavaScript1) (the standard HYF JS1)
+* [JS3 resources](https://github.com/be-hacking-hyf/javascript-3)
     * do not fork this repo, we'll be updating it regularly 
 * [homeworks template repo](https://github.com/be-hacking-hyf/javascript-3-homework)
     * fork this repo to complete the assignments on your account
@@ -33,10 +33,9 @@ https://www.quora.com/What-is-the-difference-between-arguments-and-parameters-in
     * []()   
     * []()
   
-[TOP](#javascript-1)
+[TOP](#javascript-3)
 
 ___
 ___
 
-[TOP](#javascript-1)
 ### <a href="https://hackyourfuture.be" target="_blank"><img src="https://pbs.twimg.com/profile_images/984474625009741824/Bs_qKx6-_400x400.jpg" width="100" height="100"></img></a>
