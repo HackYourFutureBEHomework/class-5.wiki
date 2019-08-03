@@ -190,7 +190,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 |[Ramzi](https://github.com/ramzisalem/HackYourFuture-Javascript2/tree/master/Week3/homework/class)|:green_heart:|||
 |[Kelemu](https://github.com/kelemu-2019/HackYourFuture-Javascript2/blob/master/Week2/Class%20Ex/classex.js)|:green_heart:|||
 | [Saliha](https://github.com/saliha54/HackYourFuture-Javascript2/tree/week3/Week3)| :green_heart: | |  |   |
-| [Efiloglu](https://github.com/Efiloglu/HackYourFuture-Javascript2/blob/master/Week3/homework/exercises.html)| :green_heart: | class exercises |  |   |
+| [Efiloglu](https://github.com/Efiloglu/HackYourFuture-Javascript2/blob/master/Week3/homework/exercises.html)| :green_heart: | |  |   |
 
 ### Homework Check-Off 3
 
