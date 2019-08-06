@@ -182,7 +182,7 @@ Add a row into this table with a link to your homework repo.  Let us know on sla
 | [Nelson](https://github.com/NelsonNaja/HackYourFuture-Javascript2/tree/js2-w3/Week3/homework/) |  :green_heart: |[link](https://nelsonnaja.github.io/HackYourFuture-Javascript2/Week3/homework/) | | |
 | [Jamal](https://github.com/jamalayubi/HackYourFuture-Javascript2/tree/master/Week1/homework) |:green_heart:| | | | | | |
 | [Berihu](https://github.com/Berihugebre/HackYourFuture-Javascript2/tree/jsweek3/Week3/classwork) | :green_heart: | | | |
-| [Hakan]() | :wavy_dash: | | | |
+| [Hakan]() | 💚  | | | |
 | [Ebru](https://github.com/ebruispir/HackYourFuture-Javascript2/tree/JS-2-week-3/Week3/homework) |:green_heart:| | | |
 | [Harun](https://github.com/prgrmfl/HackYourFuture-Javascript2/tree/week3/Week3/homework/exercise) | :green_heart: | | | |
 [Rahime](https://github.com/rcmzyldz/HackYourFuture-Javascript2/tree/week-3-homework/Week3/homework) |:green_heart:| | | |
