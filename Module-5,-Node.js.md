@@ -1,1 +1,1 @@
-[homework spreadsheet](https://docs.google.com/spreadsheets/d/15fVMzN8d42NDRFLzju_b7hP-XBl-lLt2ZUSNdbVxQIk/edit#gid=1437872619)
+[homework spreadsheet for Node.js Homeworks](https://docs.google.com/spreadsheets/d/15fVMzN8d42NDRFLzju_b7hP-XBl-lLt2ZUSNdbVxQIk/edit#gid=0)
