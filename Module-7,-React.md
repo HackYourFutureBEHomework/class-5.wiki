@@ -1,1 +1,1 @@
-[homework submission sheet](https://drive.google.com/open?id=1-s8DeGXi7WE45kx-r25abxhrWVCYeeqMo80vDAeS86w)
+[homework submission sheet](https://docs.google.com/spreadsheets/d/1-s8DeGXi7WE45kx-r25abxhrWVCYeeqMo80vDAeS86w/edit?usp=sharing)
